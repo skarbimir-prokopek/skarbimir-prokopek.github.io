@@ -20,8 +20,8 @@ website:
         text: "Seconde"
       - href: premiere/index.qmd
         text: "Première"
-      - href: hgssp/index.qmd
-        text: "HGSSP"
+      - href: hggsp/index.qmd
+        text: "HGGSP"
       - href: blog.qmd
         text: "Blog"
         
@@ -45,19 +45,25 @@ website:
           contents: 
             - text: "La Révolution française (I): de l'Assemblée à la Nation"
               href: premiere/revolution/revolution1.qmd
+            - text: "La Révolution française (II): l'expérience républicaine, de la chute de la monarchie à Thermidor"
+              href: premiere/revolution/revolution2.qmd
+            - text: "La Nation conquérante: Napoléon Bonaparte et l'Empire"
+              href: https://github.com/skarbimir-prokopek/skarbimir-prokopek.github.io/releases/latest/download/napoleon.html
             - text: "De la Révolution de février au Second empire (1848-1870)"
               href: premiere/quarante-huit/quarante_huit.qmd
             - text: "Économie et société de la France sous le Second empire"
               href: premiere/eco_soc_2empire/eco_soc_2empire.qmd
     
-    - id: hgssp
-      title: "HGSSP"
+    - id: hggsp
+      title: "HGGSP"
       style: "docked"
       contents: 
-        - section: "HGSSP"
+        - section: "Thème 1: La démocratie"
           contents:
-          - text: "Cours de spécialité HGSSP en Première générale"
-            href: hgssp/index.qmd
+          - text: "Penser la démocratie: la démocratie directe et démocratie représentative"
+            href: hggsp/democratie/democratie_directe_representative.qmd
+          - text: "Avancées et reculs des démocraties"
+            href: hggsp/democratie/avancees_reculs.qmd
 
 format:
   html:

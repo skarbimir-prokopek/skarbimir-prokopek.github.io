@@ -3,6 +3,10 @@
   links: 
     - text: La Révolution française (I): de l'Assemblée à la Nation
       href: revolution/revolution1.qmd
+    - text: La Révolution française (II): l'expérience républicaine, de la chute de la monarchie à Thermidor
+      href: revolution/revolution2.qmd
+    - text: La Nation conquérante. Napoléon Bonaparte et l'Empire
+      href: https://github.com/skarbimir-prokopek/skarbimir-prokopek.github.io/releases/latest/download/napoleon.html
     - text: De la Révolution de février au Second empire (1848-1870)
       href: quarante-huit/quarante_huit.qmd
     - text: Évolutions socio-économiques de la France du Second empire

@@ -1,0 +1,6 @@
+- title: Thème 1. Comprendre un régime politique: la démocratie
+  links: 
+    - text: Penser la démocratie: démocratie directe et démocratie représentative
+      href: democratie/democratie_directe_representative.qmd
+    - text: Avancées et reculs des démocraties
+      href: democratie/avancees_reculs.qmd

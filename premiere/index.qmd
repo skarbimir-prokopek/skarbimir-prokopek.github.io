@@ -17,6 +17,10 @@ sidebar: premiere
 
 [La Révolution française (I): de l'Assemblée à la Nation](revolution/revolution1.qmd)
 
+[La Révolution française (II): l'expérience républicaine, de la chute de la monarchie à Thermidor](revolution/revolution2.qmd)
+
+[La Nation conquérante: Napoléon Bonaparte et l'Empire](https://github.com/skarbimir-prokopek/skarbimir-prokopek.github.io/releases/latest/download/napoleon.html)
+
 ### Thème 2: La France dans l'Europe des nationalités: politique et société (1848-1871)
 
 [De la Révolution de février au Second empire (1848-1870)](quarante-huit/quarante_huit.qmd)

@@ -45,5 +45,24 @@
   "premiere/revolution/revolution1_presentation.qmd": {
     "revolution1_presentation.html": "a652a5e4",
     "revolution1_presentation.tex": "08748fab"
+  },
+  "premiere/revolution/revolution2.qmd": {
+    "revolution2.html": "996dd4b6",
+    "revolution2.tex": "718f6787"
+  },
+  "hggsp/democratie/democratie_directe_representative.qmd": {
+    "democratie_directe_representative.html": "b425dc6f",
+    "democratie_directe_representative.tex": "df6e4e6c"
+  },
+  "hggsp/index.qmd": {
+    "index.html": "8e9ea908"
+  },
+  "hggsp/democratie/avancees_reculs.qmd": {
+    "avancees_reculs.html": "1a8a3e99",
+    "avancees_reculs.tex": "4cc24a30"
+  },
+  "premiere/revolution/napoleon.qmd": {
+    "napoleon.html": "6d63b150",
+    "napoleon.tex": "9f1fa9a3"
   }
 }

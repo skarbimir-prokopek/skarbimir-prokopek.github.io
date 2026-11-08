@@ -1,0 +1,17 @@
+---
+title: "HGGSP"
+subtitle: Cours et ressources pour la spécialité Histoire-Géographie-Géopolitique-Science politique
+page-layout: article
+anchor-sections: false
+search: false
+sidebar: hggsp
+---
+
+::: {#premiere-links .column-screen-inset-right style="max-width: 850px;"}
+## Comprendre un régime politique: la démocratie
+
+[Penser la démocratie: démocratie directe et démocratie représentative](democratie/democratie_directe_representative.qmd)
+
+[Avancées et reculs des démocraties](democratie/avancees_reculs.qmd)
+
+:::

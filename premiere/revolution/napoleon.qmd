@@ -1,0 +1,323 @@
+---
+title: "La Nation conquérante"
+subtitle: "Napoléon Bonaparte et l'Empire"
+author: "Skarbimir Prokopek"
+lang: fr
+number-sections: true
+toc: true
+sidebar: premiere
+format: 
+  html: 
+    embed-resources: true
+    reference-location: margin
+    citation-reference: margin
+  pdf:
+    keep-tex: true 
+---
+
+La question inévitable que l'on pose inlassablement à propos de la période napoléonienne, qui s'étend de la prise de pouvoir par Napoléon Bonaparte en 1799 à sa défaite finale en 1815, est celle de la **continuité ou rupture**: s'agit-il de la continuation de la Révolution, ou de sa fin? Napoléon est-il le fossoyeur autoritaire, ou le fils qui étend les acquis révolutionnaires à toute l'Europe?
+
+L'aspect international change fondamentalement la donne. On n'arrivera pas à la même perception de la période en restant dans une perspective strictement française qu'en considérant l'Europe dans son ensemble.
+
+Une difficulté pratique pour envisager cette période vient de son côté foisonnant. Une quinzaine d'années, à l'échelle du [xix]{.smallcaps}^e^ siècle, c'est déjà relativement long, et ce sont des années très chargées en événements, particulièrement militaires et diplomatiques. Pour cette raison, je choisis de traiter la période de manière thématique, en renvoyant les aspects militaires dans une partie spécifique.
+
+## Des victoires à la défaite: la guerre
+
+On n'y échappe pas: la période napoléonienne, c'est quinze années de guerres permanentes. Encore plus important, l'**expérience de la guerre** est massivement partagée par toute une génération de gens pour qui la participation aux guerres napoléoniennes sera la source d'une identité et d'une fierté durant au moins un demi-siècle, et d'autres porteront cette mémoire même plus loin: c'est ainsi que que **Victor Hugo** transcrit dans [*Le Cimetière d'Eylau*](https://fr.wikisource.org/wiki/La_L%C3%A9gende_des_si%C3%A8cles/Le_Cimeti%C3%A8re_d%E2%80%99Eylau) un récit de cette bataille (1807) fait par son oncle Louis, et plus d'un siècle après la chute de Napoléon, **Marc Bloch**, tout en critiquant l'ouvrage, cite encore l'influence sur les esprits des mémoires du général **Marbot**. Cette mémoire est en elle-même un objet important d'histoire, et nous la rencontrerons peser lourd sur les événements, notamment en 1848-1852. 
+Pensez également à **Julien Sorel**, personnage principal du roman *Le Rouge et le Noir* de Stendhal. Dans le chapitre initial du livre, Julien est fasciné par la lecture du *Mémorial de Sainte-Hélène* de Napoléon, et par les récits de son ami, ancien combattant. L'action du roman est située en 1830 (*Chronique de 1830* est même son sous-titre), donc une quinzaine d'année après la défaite de Bonaparte et une vingtaine après ses plus grands succès. Julien Sorel rêve à la gloire militaire et souffre de l'impossibilité de l'atteindre dans la France de la Restauration; il place par conséquent ses espoirs d'ascension sociale dans l'Église (le *Noir* du titre est la couleur du vêtement ecclésiastique). 
+
+Sans plonger complètement dans l'histoire militaire pure (qui a ses passionnés et son marché dynamique de publications!), il faut poser plusieurs questions directement liées à la réalité militaire et guerrière.
+
+D'abord, il faut expliquer les victoires napoléoniennes: pourquoi, pendant plus d'une décennie, Napoléon inflige défaite sur défaite à l'Europe entière? La tentative d'explication doit se distancier de la fascination pour le génie de Bonaparte. Indéniablement bon général, Bonaparte n'est pas le *dieu de la guerre* qu'on a voulu voir en lui. 
+
+Question directement liée: pourquoi la paix n'était-elle pas possible?  
+Aucune des victoires, aussi éclatantes soient-elles, de Napoléon, ni aucune des paix qu'il impose à ses adversaires, n'est définitive. La stabilisation d'une Europe française s'avère impossible, la confrontation reprend jusqu'à la défaite finale de Napoléon.
+
+### L'ascension d'un général
+Bonaparte est un militaire de carrière. Son ascension au pouvoir prend appui sur sa carrière militaire. La France révolutionnaire est en guerre de manière quasi permanente depuis 1792, les occasions pour se distinguer ne devraient pas manquer.  
+Or, pour l'officier ambitieux qu'est Bonaparte, la situation n'est pas forcément prometteuse: il a toutes les raisons de penser qu'il arrive trop tard. Il n'est que capitaine au moment de la mort de Louis XVI. Toute une génération de chefs militaires remportent des victoires et battent les armées ennemies pendant que Bonaparte reste un jeune officier d'artillerie relativement inconnu. N'étant pas en position de se distinguer dans de grandes batailles du moment, il se fait un nom en combattant à l'intérieur. Le **siège de Toulon** en **1793** est son premier fait d'armes. La ville est tenue par des insurgés **royalistes** et **fédéralistes** qui ont ouvert la ville aux troupes anglaises et espagnoles.Le plan que Bonaparte soumet au général Dugommier permet de forcer les navires anglais à quitter la rade de Toulon, privant de ravitaillement les défenseurs. La ville est reprise, un général anglais, Charles O'Hara, est capturé et le nom de Bonaparte est signalé à **Robespierre** par Augustin Robespierre, son frère et commissaire, qui est le protecteur de Napoléon. Ce dernier est promu général de brigade. À la même époque il rédige une brochure politique hostile au fédéralisme et favorable aux Jacobins.
+
+Or, le coup d'État du **9 Thermidor** intervient alors que Bonaparte remonte à Paris. Le jeune général, réputé proche des Jacobins, se trouve en situation très délicate (il est même brièvement emprisonné), sans commandement et sans solde. Après avoir refusé de partir pour la guerre de Vendée, il revient aux affaires en réprimant le **soulèvement royaliste du 13 Vendémiaire** à Paris. Désormais accepté par le nouveau régime, promu général de division, Bonaparte devient commandant en chef de l'Armée de l'intérieur. 
+
+![Écrasement du soulevement du 13 Vendémiaire](13_vendemiaire.png){width="12cm"}
+
+Bonaparte lorgne sur l'Italie, où il remporte plusieurs victoires brillantes qui le rendent célèbre et populaire; la rue qu'il habite à Paris est renommée en *rue de la Victoire*. Ce qui inquiète davantage le **Directoire** (le gouvernement de la république thermidorienne après 1895) est le rôle politique qu'il commence à jouer: le général Bonaparte signe les préliminaires de la **paix de Leoben** qui mène au traité de **Campo-Formio** (1797), seul, sans consulter le Directoire. 
+
+Tandis que le gouvernement commence à chercher une manière de se débarrasser de lui, Bonaparte se dirige vers un autre projet. Devant l'impossibilité de préparer une invasion de l'Angleterre, il est décidé de frapper l'Égypte, coupant ainsi les communications entre l'Angleterre et ses colonies en Inde. 
+
+![Vue de la *bataille des Pyramides*](bataille_pyramides.png)
+
+L'expédition commence par une série de victoires, que Bonaparte **met en avant** dans ses rapports envoyés au Directoire. La *bataille des Pyramides* (21 juillet 1798) en est un bon exemple: elle est effectivement un succès, mais n'a pas la dimension décisive qu'on lui prête souvent et surtout, **elle ne se déroule pas au pied des pyramides**. Elles sont visibles à l'horizon; la bataille pourrait porter le nom de la bataille du Caire ou d'Embabech, lieu où se situait le camps adverse. Le choix du nom est un geste conscient de propagande de la part de Napoléon. 
+
+En dépit des succès initiaux, l'expédition d'Égypte est un désastre. Si les troupes françaises battent les Mamelouks égyptiens puis les troupes ottomanes sur terre, l'amiral **Nelson** détruit la flotte française à **Aboukir** (1-2 août 1798). Le corps expéditionnaire est donc enfermé en Égypte. Plus tard, lorsque les Français doivent se porter en Syrie pour combattre l'intervention ottomane (turque), une épidémie de peste se déclare dans l'armée française. La situation militaire est alors désespérée (pendant ce temps, les Britanniques transportent des troupes depuis l'Inde). Mais l'information circule lentement, et alors même que Bonaparte sait que l'expédition est défaite, en France il est perçu comme victorieux. Il abandonne donc ses troupes, les confie au général Kléber, et revient en France pour préparer son coup d'État.
+
+L'impact de l'expédition d'Égypte est très important, puisque les savants qui accompagnent les troupes lancent des travaux qui changent la connaissance de la géographie et de l'histoire; le public français est alors fasciné par l'Égypte. Réalité plus sombre, l'expédition d'Égypte est un laboratoire du colonialisme français.   
+À court terme, du point de vue de la carrière de Napoléon Bonaparte, l'expédition, bien que perdue (il le regrettera encore à Sainte-Hélène, pensant qu'il a perdu l'occasion d'être un *nouvel Alexandre*), est le tremplin vers le pouvoir grâce à son habileté de propagandiste.
+
+### Une armée révolutionnaire à l'œuvre
+L'armée de Napoléon est, surtout au début, l'armée révolutionnaire. 
+
+D'une part, cela caractérise les rapports qui règnent dans cette armée et qui diffèrent beaucoup de ceux qui existent dans les armées adverses (prussienne, russe, autrichienne, mais aussi anglaise, même si l'armée anglaise ne ressemble pas vraiment aux autres), mais aussi dans les armées françaises d'Ancien régime. 
+D'autre part, cela signifie que les **victoires de Napoléon ne sont pas (seulement) l'œuvre de Napoléon** mais sont dues à l'efficacité de l'instrument militaire hérité des généraux révolutionnaires, au premier rang desquels **Lazare Carnot**.  
+Le problème qui s'est posé aux chefs militaires révolutionnaires dès 1792 était lié au manque de temps. La manière de faire la guerre au [xviii]{.smallcaps}^e^ siècle supposait un entraînement (voire un dressage) long et brutal pour apprendre des manœuvres précises en rangs serrés et le maniement des armes très peu précises et qui nécessitaient beaucoup de gestes pour être rechargées. Le film *Barry Lyndon* (Stanley Kubrick, 1975) en donne une représentation assez fidèle:
+
+
+:::{.content-visible unless-format="pdf"}
+{{< video https://www.youtube.com/watch?v=rh6C4Zpvngc >}}
+:::
+
+Or cette technique, perfectionnée par les Prussiens (le roi Frédéric-Guillaume I^er^, qui règne de 1713 à 1740, est ainsi surnommé *Soldatenkönig*, roi-soldat, ou, comme on dit usuellement en français, le **roi-sergent**), est trop complexe pour les **volontaires** mobilisés par la France révolutionnaire. Si les anciens régiments royaux peuvent jouer un rôle décisif grâce à leur entraînement (comme lors de la bataille de Valmy, où les sans-culottes équipés de piques n'ont chargé qu'une fois la bataille déjà réglée), le temps manque pour former les volontaires. Les généraux révolutionnaires inventent donc une manière de combattre nouvelle, reposant sur des formations plus relâchées des **tirailleurs** plutôt que des lignes rigides; les soldats chargent leurs fusils et tirent le plus rapidement possible sans chercher à donner des salves coordonnées. Les armées révolutionnaires sont ainsi plus souples, plus rapides, et capables de tirer profit de l'esprit combatif et de l'ardeur patriotique des volontaires, là où les soldats prussiens, autrichiens ou russes sont surtout terrorisés par le bâton de leurs supérieurs. **Lazare Carnot** écrit que, lorsque l'armée est en marche, il n'y a pas de règlement plus souple que le règlement français; les rapports entre les soldats et les sous-officiers et officiers sont presque fraternels, mais une fois que les trompettes sonnent, il n'y a pas de règlement plus sévère, puisque toute faiblesse peut être punie de mort immédiatement. Ces rapports favorisent une véritable **méritocratie** dans l'armée où des hommes de rang peuvent s'élever très rapidement s'ils se distinguent, très loin de la hiérarchie rigide des armées d'Ancien régime. L'armée est une véritable voie de promotion sociale. Peu après la défaite de Napoléon, Louis XVIII dit en 1819 aux élèves de Saint-Cyr *Il n'en est pas un dans vos rangs qui n'ait pas dans sa giberne* (boîte qui sert à porter les cartouches) *le bâton de maréchal de France*. Cette phrase, bien que postérieure à l'époque napoléonienne (et bien moins vraie sous la Restauration!), est restée rétrospectivement associée à l'armée napoléonienne.
+
+![*Napoléon I^er^ passe en revue la Garde (Bataille d'Iéna, 14 octobre 1806)*, tableau par Horace Vernet (Musée du Château de Versailles). Notez la tenue sobre de l'empereur qui contraste avec celle de l'officier au premier plan.](Iena_Vernet.png)
+
+Napoléon hérite de ce type d'armée et maintient ce caractère. Surtout au début de sa carrière, il est très proche de ses soldats, il discute avec de simples hommes de rang dont il retient les visages; il porte un uniforme très simple, ce qui lui gagne le surnom de *petit caporal*; Lors de la **campagne d'Italie**, il n'hésite pas à se mettre en danger: lors de la bataille du **pont d'Arcole** (1796) il n'hésite pas à se lancer, le drapeau à la main, à l'assaut pour entraîner ses troupes; quatre généraux français (Verdier, Bon, Verne, Lannes) sont blessés dans la même bataille. 
+
+Cet esprit révolutionnaire se maintient dans l'armée alors même que le pouvoir napoléonien s'écarte de la révolution. [La bataille d'Austerlitz (1805), peut-être la plus grande victoire de Napoléon, très représentative de sa manière de faire la guerre](https://www.radiofrance.fr/franceinter/podcasts/2000-ans-d-histoire/austerlitz-1519359), l'illustre encore. 
+
+Le discours de Napoléon à ses troupes, fait à la suite de la bataille, est resté célèbre: 
+
+> Soldats ! Je suis content de vous. Vous avez à la journée d’Austerlitz, justifié tout ce que j’attendais de votre intrépidité ; vous avez décoré vos aigles d’une immortelle gloire. Une armée de cent mille hommes, commandée par les empereurs de Russie et d’Autriche, a été, en moins de quatre heures, ou coupée ou dispersée. Ce qui a échappé à votre fer s’est noyé dans les lacs. Quarante drapeaux, les étendards de la garde impériale de Russie, cent vingt pièces de canon, vingt généraux, plus de trente mille prisonniers, sont les résultats de cette journée à jamais célèbre. [...]
+>
+> Soldats, lorsque tout ce qui est nécessaire pour assurer le bonheur et la prospérité de notre patrie sera accompli, je vous ramènerai en France; là vous serez l’objet de mes plus tendres sollicitudes. Mon peuple vous reverra avec joie, et il vous suffira de dire «J’étais à la bataille d’Austerlitz», pour que l’on réponde: « Voilà un brave ».
+>
+>Source: *Les bulletins de la Grande Armée : précédés et accompagnés des rapports sur les armées françaises de 1792 à 1815, avec des notes historiques et des notes biographiques renfermant des documents entièrement inédits et l’histoire militaire de Napoléon*, par A. Pascal. Paris, E. Prieur, J. Dumaine, 1844, 6 vol. Voir volume III, p. 169-187
+
+Sur le plan de l'organisation, l'innovation de Napoléon est l'invention du **corps d'armée**. Introduit en 1805, cet ensemble réunit plusieurs divisions en grandes unités **interarmes** (infanterie, cavalerie, artillerie). Les corps d'armée sont confiés à des **maréchaux** et sont capables d'opérer de manière autonome, tout en restant suffisamment petits pour pouvoir **vivre sur le pays** (c'est-à-dire s'approvisionner sur les ressources du territoire occupé, sans dépendre des livraisons depuis le pays d'origine) et donc s'affranchir des contraintes de la **logistique**. Ils sont mobiles; séparés en général d'une journée de marche, ils peuvent se concentrer pour assurer une supériorité numérique lors des **batailles décisives**.
+
+**Pour les intéressé.e.s:**
+
+Il n'est pas question ici de plonger dans l'étude des aspects strictement militaires; ce domaine (parfois moqué sous l'appellation de l'«histoire-batailles») n'est pas réellement sans intérêt, et il a ses passionnés et sa littérature, gigantesque. Quelques éléments ici pour comprendre les succès napoléoniens.
+
+La stratégie révolutionnaire et napoléonienne repose sur la **rapidité de mouvement**. Pour Napoléon, un bon soldat c'est un soldat qui marche bien. Cette mobilité doit compenser l'infériorité numérique. Quasi toujours, les armées françaises sont inférieures en nombre à leurs adversaires **coalisés**; la stratégie française (puisque Napoléon n'est pas le seul à l'appliquer) est de nier cet avantage par des mouvements rapides qui permettent de concentrer les forces *là où il faut* et obtenir un avantage numérique à l'endroit stratégique. 
+
+![La campagne d'Autriche, 29 août -- 4 décembre 1805](campagne_1805.png)
+
+La **campagne de 1805** en est un des meilleurs exemples. L'armée française est concentrée sur la côte de la Manche, notamment à Boulogne-sur-Mer, en prévision d'un projet (en réalité, assez chimérique) de débarquement en Angleterre. Lorsque la **Troisième coalition** (Angleterre, Russie, Autriche) déclenche la guerre en août 1805, la situation est donc très défavorable. L'armée française se lance alors vers le Rhin à marche forcée, faisant des étapes de 50 km par jour (dans le froid, avec un équipement lourd et inconfortable et avec des sabots en bois pour chaussures...). Napoléon contourne les Autrichiens (qui s'attendent à une confrontation en Forêt-Noire) et vainc d'abord l'armée autrichienne à Ulm, de manière à empêcher leur jonction avec les Russes. Vienne est occupée. Napoléon se porte alors vers les Russes qu'il affronte en Moravie (actuelle République Tchèque), à **Austerlitz** (aujourd'hui Slavkov u Brna).
+
+L'affrontement décisif se joue donc entre la **Grande armée** et l'armée russe ainsi que des troupes autrichiennes, d'où l'appellation de **bataille des trois empereurs**. Napoléon exploite efficacement la configuration de terrain et prévoit les mouvements adverses, puis induit l'ennemi en erreur sur ses propres forces, en abandonnant les hauteurs du futur champ de bataille et en demandant une entrevue avec le tsar Alexandre, qui envoie son aide de camp, le prince Dolgoroukov. Croyant les Français plus faibles qu'ils ne le sont, les coalisés avancent vers l'ouest, en direction du village de Tellniz, s'exposant à l'attaque des troupes du général Soult sur leur flanc.
+
+![Plan de la bataille d'Austerlitz, le 2 décembre 1805](austerlitz_plan.png)
+
+Le succès tactique est complet, les coalisés essuient une défaite humiliante et la coalition est défaite, malgré la victoire maritime anglaise à Trafalgar. Sur le plan militaire, la stratégie de Napoléon à Austerlitz rappelle fortement celle d'Alexandre de Macédoine à Gaugamèles, en 331 av. J.-C. 
+
+Voici comment un grand théoricien militaire décrit la stratégie de Napoléon:
+
+> Son système d'opérations [celui de Bonaparte] reposait sur une *distinction absolue entre le dispositif opérationnel dispersé et formant un large filet et le dispositif de bataille concentré.* L'adversaire, manœuvrant à l'ancienne mode restait plus ou moins groupé. Napoléon par son large filet l'empêchait de prévoir son point futur de concentration, l'aveuglait et le paralysait. Il pouvait alors l'encercler s'il restait fixe (comme à Ulm) ou mieux encore le contourner et venir se placer sur sa ligne de communication pour le forcer à la bataille à fronts renversés (comme à Iéna). De toute façon, l'ennemi ne pouvait plus se dérober et devait accepter la bataille, même à son désavantage. Les opérations dans cette phase ^[l'auteur décrit cette manière de faire la guerre comme la 2^e^ phase («Opérations et batailles distinctes mais liées») d'une évolution de la stratégie, qui part de la guerre médiévale comme 1^ere^ phase et aboutit à la guerre nucléaire, décrite comme la 6^ème^ phase] commandent la bataille. La guerre redevient décisive, foudroyante.  
+> La technique des opérations napoléoniennes est essentiellement cinématique^[C'est-à-dire fondée sur le mouvement] et logistique. Il s'agit toujours des calculs de mouvements permettant les concentrations, les appuis réciproques et les enveloppements, et de calculs logistiques permettant ces mouvements. Comme en outre, Napoléon dispose d'une armée parfaitement «rodée» sur le plan tactique, donc spécialement apte à engager rapidement ou à se dégager, sa stratégie opérationnelle lui donne victoire sur victoire.  
+> Mais l'adversaire apprend peu à peu les règles du jeu. Il devient de moins en moins ponctuel et finit par présenter, lui aussi, des dispositifs opérationnels en filet couvrant une large partie du théâtre d'opérations. La manœuvre napoléonienne devient de plus en plus difficile jusqu'à ce que l'infériorité des moyens français entraîne la défaite.
+>
+> Général André Beaufre, *Introduction à la stratégie*, Fayard, 2012 (éd. originale 1963), p. 84-85
+
+### La défaite
+La citation du général A. Beaufre ci-dessus esquisse une explication de la défaite finale de Napoléon, mais il faut aller plus loin. Il nous faut expliquer **pourquoi la stratégie gagnante de Napoléon finit par échouer** (ce à quoi A. Beaufre répond), mais aussi **pourquoi les guerres napoléoniennes ne pouvaient pas s'arrêter avant la défaite**. 
+
+Sur le plan militaire, deux revers sautent aux yeux. D'une part, la France est systématiquement **battue sur mer**. La défaite d'Aboukir avait condamné l'expédition d'Égypte, celle de **Trafalgar**, dans laquelle l'amiral **Horatio Nelson** détruit la flotte franco-espagnole, est certainement la défaite la plus significative de la France de Bonaparte. L'Angleterre est ainsi hors d'atteinte et elle conserve toute liberté d'organiser le combat contre la France et de mobiliser les ressources de son empire colonial, alors que la France perd tout espoir de faire de même: après l'échec des opérations dans le bassin caribéen, Napoléon tire un trait sur les dernières possessions américaines et vend la Louisiane aux États-Unis.
+Dans le monde anglophone, on analyse volontiers la lutte contre l'Empire français comme l'affrontement entre la puissance terrestre (la France) et la puissance maritime anglaise, supérieure. Ainsi, en Angleterre voue-t-on un véritable culte à Nelson; mais cette idée inspire aussi des choix stratégiques. À la fin du [xix]{.smallcaps}^e^ siècle, le contre-amiral américain **Alfred Thayer Mahan** publie *The Influence of Sea Power upon History, 1660-1783* (1890), ouvrage suivi en 1892 de *The Influence of Sea Power upon the French Revolution and Empire: 1793-1812*. Dans ses livres, Mahan voit dans la suprématie maritime britannique l'explication de la puissance de la Grande Bretagne; il défend l'idée que la puissance maritime l'emporte toujours sur la puissance terrestre, et argumente en faveur de la construction par les États-Unis d'une marine puissante et d'une politique expansionniste. 
+
+![Graphe de Charles Minard de 1869, montrant le nombre d'hommes au sein de la Grande Armée à l'aller et au retour de Moscou lors de la campagne de 1812, leurs mouvements, ainsi que les températures (indiquées en degrés Réaumur, 1°R = 1,25°C)](Minard.png)
+
+La chute de l'Empire commence avec l'échec de la **guerre contre la Russie en 1812**. Déclenchée pour soumettre finalement le dernier grand adversaire sur le continent, elle est entreprise par une Grande Armée au sommet de sa puissance. Malgré les victoires initiales, comme la controversée **bataille de Borodino**, que Napoléon désigne comme la **bataille de la Moskova**, en référence à la rivière, puisque la ville de Moscou est distante de 125 km, Napoléon s'enlise. À Borodino, Napoléon tente d'imposer la bataille décisive, à sa manière habituelle. Il réussit à faire reculer les Russes du maréchal **Koutouzov** et s'ouvre la voie de la capitale russe, mais au prix de pertes très lourdes. Mais l'armée russe n'est pas détruite, et contrairement aux espoirs de Napoléon, la prise de la capitale russe n'entraîne pas la reddition de l'adversaire. Après l'**incendie de Moscou**, déclenché par des combattants russes, l'armée française doit entamer une retraite, en plein hiver, et subissant le harcèlement continu des **partisans** russes.
+
+![*Napoléon traversant la Bérézina*, tableau de January Suchodolski (1866), Musée national de Poznań. Cette bataille victorieuse de la retraite de Russie, dans laquelle l'armée française réussit à traverser la rivière de la Bérézina au prix de grandes pertes grâce à l'héroïsme des pontonniers néerlandais du général Jean-Baptiste Éblé qui construisirent des ponts improvisés travaillant dans l'eau glacée, est devenue dans le langage commun une métonymie de la retraite de Russie et synonyme de la défaite.](berezina.png)
+
+L'année suivante, lorsque la guerre se déplace en Allemagne, l'armée française n'est plus qu'une ombre de ce qu'elle était, et les États d'Europe, qui avaient été contraints à l'alliance avec la France, se soulèvent. En 1813 et 1814, Napoléon mène une campagne brillante mais désespérée, et finit contraint à l'**abdication**. Il est exilé sur l'**île d'Elbe**, sur la côte italienne, où il conserve une cour, pendant que les coalisés discutent à Vienne de l'avenir de l'Europe.
+
+L'année suivante, Napoléon entreprend un retour (parfois désigné comme le *Vol de l'aigle*). Les troupes envoyés pour l'arrêter rejoignent sa cause; le roi Louis XVIII (ancien comte d'Artois) s'enfuit de Paris. Mais les forces coalisées disposent toujours d'une supériorité écrasante: les **Cent jours** de Napoléon finissent avec la défaite de **Waterloo**, après laquelle Napoléon abdique une deuxième fois. Il est alors exilé sur l'**île de Sainte-Hélène**, une possession britannique minuscule au milieu de l'Atlantique Sud. Bien que certains de ses partisans tentent encore d'imaginer des moyens de ramener Napoléon au pouvoir, il abandonne lui-même l'espoir. Il se consacre à l'écriture de son testament politique, le *Mémorial de Sainte-Hélène*, et meurt en 1821.
+
+![L'Empire français et le blocus continental](carte_blocus_continental.png)
+
+La **défaite maritime** joue un rôle important. Tandis que l'Angleterre peut pratiquer le blocus maritime, la France riposte par le **blocus continental**: ne pouvant pas couper l'Angleterre des ressources qu'elle peut se procurer dans le monde entier, la France napoléonienne tente de la couper des marchés où écouler ses produits. Pour cela, il est nécessaire de contraindre les pays d'Europe à refuser de commercer avec l'Angleterre. Or, cela s'avère impossible à appliquer. D'une part, certains États refusent: le Portugal reste fidèle à son alliance avec l'Angleterre (le pays peut même être considéré comme un quasi-protectorat britannique), de même que la Suède, pourtant dirigée par un général français, **Bernadotte**. Outre ces adversaires déclarés, la plupart des «alliés» de la France au sommet de sa puissance (en 1810-1811) sont des alliés forcés, à contre-cœur, qui n'attendent qu'une occasion de se détacher de la France. Le blocus est donc très peu étanche, puisque non seulement il est irréalisable d'empêcher la **contrebande** sur un trait de côte d'une longueur mathématiquement infinie (oui! C'est un vrai problème mathématique qui a mené à la découverte des fractals), mais encore dans beaucoup d'endroits les autorités ferment volontairement les yeux.
+
+Le dernier aspect de la défaite, sur lequel nous reviendrons plus amplement, est la résistance des **nations** d'Europe. Le soulèvement en **Espagne en 1808** est le premier, et il met l'Empire en difficultés sérieuse, offrant à l'Angleterre une voie d'entrée sur le Continent et une brèche dans le blocus. Les Allemands, à leur tour, ressentent la domination française comme une humiliation. Le sentiment national allemand se construit alors contre la France, et la guerre de 1813 devient, pour les allemands, une *Befreiungskrieg*, guerre de libération.
+
+## Un nouvel ordre politique
+
+Revenons à la question fondamentale sur la période: poursuite ou fin de la Révolution? Pour le moment, nous conserverons un point de vue français, avant d'élargir la perspective dans la partie suivante.
+
+### Finir la révolution
+À ses débuts, le pouvoir de Napoléon est le prolongement de celui du Directoire: le **18 Brumaire** ne s'écarte pas vraiment du **9 Thermidor**. Ce dernier installe en 1795 une **république conservatrice**, foncièrement méfiante de la démocratie. Comme l'explique **Bussy d'Anglas** dans un discours de 23 juin 1795 le bon gouvernement des «honnêtes gens» *modéré, pondéré, dépolitisé doit tenir tenir le pouvoir exécutif sans se soumettre aux changements du pouvoir législatif*, (**P. Serna**). Le régime du Directoire est caricaturé comme corrompu et faible; en réalité, ce régime change (déjà!) le sens de la république. Désormais, le **peuple** est placé à côté de la politique; il est décrit comme immature, inculte et violent. Il n'est pas question qu'il se dirige tout seul; au contraire, les affaires de l'État doivent être assumées par des spécialistes éduqués et ayant des **propriétés**, ce qui les rendrait responsables. La **déclaration des devoirs du citoyen**, dont est accompagnée la Constitution de 1795, sacralise la **propriété privée** et les vertus **individuelles**. Les vertus publiques du citoyen, que les régimes précédents mettaient en avant, sont remplacées par des qualités privées et un idéal de l'ascension sociale individuelle. Les citoyens doivent s'occuper de leurs propres affaires (pour les spécialistes HGGSP: **c'est du Benjamin Constant dans le texte!**) pendant que les cinq directeurs gouvernent. Le régime, moqué pour être faible et corrompu, ne tient que par la force. Les militaires politisés interviennent de plus en plus dans la vie politique, plus d'une centaine de villes sont en état de siège et soumises au pouvoir des gouverneurs militaires. Plus les citoyens sont coupés de la politique et invités à s'en méfier, plus ils doivent admirer les exploits et les vertus militaires. Le coup de force de Napoléon, le 19 Brumaire (bien qu'il ait lui-même choisi de mettre l'accent sur la journée du 18), autrement dit le 10 novembre 1799, s'inscrit parfaitement dans la continuité de ce régime. 
+
+La Constitution de 1800 (24 Frimaire An VIII) poursuit la direction de la «sévérité républicaine», peu différente de l'orientation politique présente depuis 1797. 
+
+![La proclamation de la Constitution du 24 Frimaire An VIII](constitution_24_frimaire.png){width="12cm"}
+
+Le Premier Consul déclare alors: **«Citoyens, la révolution est fixée aux principes qui l'ont commencée; elle est finie»**.  
+La Révolution est une bonne chose, mais uniquement au temps passé; il faut préserver ses acquis, mais arrêter le processus. Le Premier consul entend ainsi geler la révolution tout en en préservant les acquis - voilà toute l'ambiguïté du régime. 
+
+Pour **Pierre Serna**, la rupture n'a pas lieu en 1799, comme le placent traditionnellement les travaux des historiens, mais **en 1802**, lorsque le second **plébiscite** valide non seulement le pouvoir personnel de Bonaparte, mais aussi un véritable tournant autoritaire: Bonaparte obtient le Consulat à vie (initialement, son pouvoir exécutif devait être partagé avec deux vétérans de la Révolution, Cambacérès et le vieux Sieyès), ainsi que des pouvoirs quasi discrétionnaires sur l'ensemble des institutions. Bonaparte devient, selon le mot de Quinet (1865), un «roi de la Révolution».  
+La même année, Bonaparte précipite la signature du **Concordat**. Certes, le concordat napoléonien mécontente la papauté en donnant trop (au goût du pape)
+de contrôle sur l'Église à l'État, mais abandonne néanmoins la **séparation de la République et de l'Église**, qui était en place depuis 1794. Les autres religions sont admises, mais le culte catholique redevient officiellement la religion dominante du pays.  
+La Chambre législative (qui discute des lois, mais ne le vote plus) est épurée avec l'exclusion de 80 députés pas assez dociles. L'Institut est mis au pas.  
+Le recul le plus important et le plus choquant est le **rétablissement de l'esclavage**, abandonnant l'idéal d'égalité universelle au nom des intérêts commerciaux. Enfin, avant même la création de la noblesse d'Empire, la création de la **Légion d'honneur** permet de réintroduire un cérémonial très monarchique.
+
+![*Portrait en pied de Napoléon Bonaparte en Premier Consul*, Antoine-Jean Gros, 1802 (Musée de la Légion d'Honneur). Bonaparte est représenté comme un monarque d'un nouveau genre; armé, mais en tenue d'apparat distincte de l'uniforme militaire. Les feuilles sur lesquelles il s'appuie contiennent la liste des traités internationaux qu'il a conclus (dont Plaisance, Tolentino, Leoben, Campo-Formio... Amiens), ainsi que la date du 18 Brumaire (sa prise de pouvoir) et le Concordat. La feuille en dessous porte le plan de la bataille de Marengo (1800), sa grande victoire en Italie.](Baron_Antoine_Jean_Gros_Napoleon_1er_Consul.jpg){width="10cm"}
+
+En **1804** Napoléon transforme le régime. Les derniers éléments de la fiction républicaine sont abandonnés, hormis la sanction du peuple. L'instauration de l'Empire (distinction réellement importante, Bonaparte est **Empereur des Français**, et non «de France») est validée par le **plébiscite**. Le titre monarchique dont se pare Napoléon et qu'il donne à son épouse s'accompagne de la création de toute une **noblesse d'empire** qui répète le vocabulaire, les titres et les gestes de la vieille noblesse d'Ancien régime, bien qu'elle ne soit pas héréditaire et qu'elle repose sur un mérite proche dans le temps.
+
+![*Le Sacre de Napoléon*, tableau monumental de Jacques-Louis David (1805-1807). La cérémonie a lieu le 2 décembre 1804 dans la cathédrale Notre-Dame de Paris, et non à Reims, habillée pour l'occasion des parements néoclassiques et de tentures brodées d'**abeilles** à la place des fleurs de lys. Le tableau représente le moment où, alors que le pape Pie VII s'apprêtait à saisir la couronne dite «de Charlemagne» pour en couronner Napoléon, ce dernier l'a pris pour se couronner lui-même, puis couronner son épouse Joséphine de Beauharnais.](couronnement_imperial_David.png)
+
+### Une remise en ordre
+Le régime napoléonien se propose une remise en ordre autoritaire de la France. Il s'agit d'en finir avec le chaos révolutionnaire, stabiliser un pouvoir fort et favoriser l'adhésion de la population grâce à un ordre public propice aux affaires. Le caractère **policier** du régime se renforce progressivement. Le territoire est quadrillé, le code pénal devient plus sévère avec le rétablissement de la torture et de la mutilation. Une Police de haute sécurité est organisée et confiée à l'un des personnages les plus emblématiques du régime, **Joseph Fouché**^[pour ce personnage, ainsi que pour Talleyrand, si vous vous intéressez au théâtre, regardez *Le Souper*, film d'Édouard Molionaro de 1992 avec Claude Rich et Claude Brasseur dans les rôles principaux, adaptation cinématographique d'une pièce de Jean-Claude Brisville de 1989], qui s'applique à faire traquer, surveiller et ficher tout individu un tant soit peu critique. On lui attribue la formule selon laquelle «là où trois comploteurs se rencontrent, deux sont mes indicateurs» -- si la formule est vraisemblablement **apocryphe**, il entretient en effet un réseau d'indicateurs, souvent payés et recrutés parmi les éléments les plus douteux. 
+
+> Réprimez un peu les journaux, faites-y mettre de bons articles, faites comprendre aux rédacteurs du Journal des Débats, du *Publiciste* et de la *Gazette de France*, qui sont, je crois, les journaux les plus en vogue, pour leur déclarer que s’ils continuent d’alarmer sans cesse l’opinion, leur durée ne sera pas longue ; que le temps de la Révolution est fini, qu’il n’y a plus en France qu’un seul parti ; que je ne souffrirai jamais que les journaux disent ni fassent rien contre mes intérêts ; qu’ils pourront faire quelques petits articles, où ils pourront mettre un peu de venin, mais qu’un beau jour, on leur fermera la bouche.
+>
+> Lettre de Napoléon I^er^ au ministre de la Police Joseph Fouché, le 22 avril 1805
+
+Le régime est martial, par ses origines mais aussi par ses pratiques et son apparence. Le modèle de promotion individuelle au mérite, par l'armée ou par l'administration, s'accompagne d'un affichage des marques d'un ordre militaire: arcs de triomphe, monuments, images de Napoléon ou du moins ses initiales. Mais l'Empire multiplie aussi des ouvrages de l'art, tels les ponts. C'est non seulement un aspect de la mise en ordre du pays, mais une orientation vers la réussite économique individuelle.
+
+Au service de cette politique, les **grands corps d'État** sont développés selon le modèle militaire. Ainsi, les **lycées impériaux** sont créés en 1802 pour former «l'élite de la nation» dans un régime militaire.  Les **grandes écoles** sont formées, surtout pour fournir les techniciens nécessaires.
+
+![Élève du Lycée impérial Charlemagne. Notez l'uniforme.](lycee_imperial_charlemagne.png){width="10cm"}
+
+L'**administration** s'était déjà largement développée et structurée entre 1792 et 1799; Napoléon reprend ce système et le perfectionne. Les **ministères** sont organisés de manière verticale. Surtout, ils reçoivent un relais efficace partout dans le territoire dans la personne des **préfets** qui détiennent le vrai pouvoir dans les départements. 
+
+Enfin, la pièce maîtresse est le **Code civil**, promulgué le **21 mars 1804**. 
+
+> Article 1. Les lois sont exécutoires dans tout le territoire français […].
+>
+> Article 8. Tout Français jouira des droits civils.
+>
+> Article 213. Le mari doit protection à sa femme, la femme doit obéissance à son mari.
+>
+> Article 227. Le mariage se dissout: 1° par la mort de l’un des époux; 2° par le divorce légalement prononcé.
+>
+> Article 544. La propriété est le droit de jouir et disposer des choses de la manière la plus absolue, pourvu qu’on n’en fasse pas un usage prohibé par les lois ou les règlements.
+>
+> Article 745. Les enfants ou leurs descendants succèdent à leurs père et mère, aïeuls ou aïeules, ou autres ascendants, sans distinction de sexe ni de primogéniture […]
+>
+> Article 1781. Le maître [des ouvriers ou des domestiques] est cru sur son affirmation : pour la quotité des gages; pour le paiement du salaire de l’année échue ; et pour les acomptes donnés pour l’année courante.
+>
+> Extrait du Code civil
+
+Ce chantier juridique monumental est d'emblée conçu comme la grande œuvre du régime. Le 8 mai 1802, Napoléon déclare au Conseil d'État, lors d'une discussion du projet de loi créant la Légion d'honneur:
+
+ > On a tout détruit, il s’agit de recréer. […] Nous sommes épars, sans système, sans réunion, sans contact. […] il faut […] jeter sur le sol de France quelques **masses de granit**.
+
+Ces «masses de granit» sont, notamment, le Conseil d'État, la Banque de France, la Légion d'honneur, la Cour des comptes, les préfets ou encore le Concordat -- mais le Code civil occupe une place toute particulière parmi elles. Il consacre l'unité juridique du territoire, le principe de l'égalité devant la loi ou encore la disparition de tout privilège de naissance, ce qui l'ancre fermement dans le projet révolutionnaire. Mais le Code civil napoléonien sert un projet de (re)mise en ordre de la société et de hiérarchie. Il assigne à chacun une place dans la société: au cœur de la vision de la société est l'homme, père de famille et propriétaire. Soumis au pouvoir et à ses agents dans le domaine politique et civil, le père de famille reçoit l'autorité nouvelle sur sa famille, aussi bien femme qu'enfants. Les femmes deviennent des mineures éternelles, expulsées de la vie publique; les enfants sont subordonnés, les travailleurs (ouvriers comme domestiques), infantilisés.
+
+> La France, ainsi que les autres grands États de l'Europe, s'est successivement agrandie par la conquête et par la réunion libre de différents peuples. […] De là cette prodigieuse diversité de coutumes que l'on rencontrait dans le même empire : on eût dit que la France n'était qu'une société de sociétés. […] Des magistrats recommandables avaient, plus d'une fois, conçu le projet d'établir une législation uniforme. L'uniformité est un genre de perfection […] Mais comment donner les mêmes lois à des hommes qui, quoique soumis au même gouvernement, ne vivaient pas sous le même climat, et avaient des habitudes si différentes ? Tout à coup une grande révolution s'opère. On attaque tous les abus, on interroge toutes les institutions. […] Alors on revient aux idées d'uniformité dans la législation, parce qu'on entrevoit la possibilité de les réaliser. […] Mais un bon Code civil pouvait‑il naître au milieu des crises politiques qui agitaient la France ? […] Aujourd'hui, la France respire et la constitution qui garantit son repos lui permet de penser à sa propriété. De bonnes lois civiles sont le plus grand bien que les hommes puissent donner et recevoir.
+>
+> Jean-Étienne‑Marie Portalis, *Discours préliminaire du premier projet de Code civil*, 1801.
+
+Napoléon lui-même reconnait dans le Code civil sa plus grande réalisation. L'un de ses compagnons d'exil, Montholon, rapporte une phrase restée célèbre:; 
+
+> Ma vraie gloire, ce n’est pas d’avoir gagné quarante batailles; Waterloo effacera le souvenir de tant de victoires. Ce que rien n’effacera, ce qui vivra éternellement, c’est mon Code civil. 
+>
+> Charles-Tristan de Montholon, *Récits de la captivité de l'Empereur Napoléon à Sainte-Hélène*, 1847, tome I, p. 401
+
+## L'Europe bouleversée
+D'un point de vue purement français, on ne peut que voir le pouvoir napoléonien comme un recul autoritaire par rapport à la période révolutionnaire, même dans ses phases les plus conservatrices. Mais tout change lorsqu'on élargit la vue.   
+Les succès militaires des armées d'Empire interdisent de ne regarder que la France: Napoléon bouleverse toute l'Europe. Il faut donc mesurer **l'impact de l'expansion napoléonienne en Europe**.  
+Nous avons déjà évoqué l'hostilité des monarchies européennes. De l'extérieur, l'autoritarisme de Napoléon ne change rien au fait qu'il est un général révolutionnaire, roturier, et un danger pour l'ordre social d'Ancien régime qui continue à régner partout en dehors de la France. On peut donc reprocher à Napoléon d'être le fossoyeur de la Révolution, mais il est indéniable que ses armées et son administration répandent les principes issus de la révolution sur tout le continent. Or, **comment concilier la diffusion des idées révolutionnaires en Europe et le rejet de la domination française?**
+
+### «Contre nous de la tyrannie...»? Napoléon contre l'Europe des princes
+Comme l'armée napoléonienne garde les caractéristiques d'une armée révolutionnaire sous l'Empire, aux yeux des monarchies européennes la France napoléonienne est encore révolutionnaire, et cela la rend inacceptable. Napoléon est certes représenté comme un **tyran**, mais cela renvoie à l'absence de **légitimité** de son pouvoir (d'un point de vue monarchique et aristocratique), ainsi qu'à son expansionnisme, pas du tout à l'absence de démocratie. Napoléon lui-même, tout en recréant une noblesse, fait reposer sa légitimité sur les victoires militaires plus que tout autre chose. Selon une anecdote restée célèbre (mais probablement apocryphe), il aurait refusé les propositions de lui inventer une généalogie princière en rétorquant *Ma noblesse vient de Marengo!*, faisant référence à la victoire qu'il avait remportée sur les Autrichiens en 1800. 
+
+L'entrevue avec le prince Dologoroukov avant la bataille d'Austerlitz, déjà mentionné, illustre ce fossé: le prince, sûr de sa position aristocratique, se comporte avec arrogance et dépeint au tsar un adversaire méprisable. 
+
+On trouve une véritable incarnation de cet ordre aristocratique foncièrement hostile à tout produit de la France révolutionnaire dans le chancelier autrichien, le **prince Klemens Wenzel von Metternich**.
+
+![*Le prince Klemens Wenzel von Metternich*, portrait par Thomas Lawrence, vers 1815](metternich_portrait.png){width="10cm"}
+
+Homme d'État de diplomate, Metternich est extrêmement conservateur même pour son époque. Il sera pour cette raison haï de la population et forcé à fuir Vienne en 1848. Diplomate efficace et un des architectes de l'ordre européen lors du Congrès de Vienne en 1815 (ce qui lui vaut l'admiration de certains diplomates américains du [xx]{.smallcaps}^e^ siècle, eux aussi très conservateurs), il est aussi critiqué pour être un homme très imbu de lui-même. Une citation qui lui est attribuée illustre bien son conservatisme aristocratique: il aurait dit qu'*en Autriche, l'homme commence au baron*.
+
+De son point de vue, aucune trace de la révolution ne peut être acceptée pour garantir la paix: 
+
+> La paix n’existe pas dans une situation révolutionnaire ; que Robespierre déclare une guerre éternelle aux châteaux ou que Napoléon la fasse aux puissances, la tyrannie est la même, et le danger seulement plus général.
+> 
+> Lettre de Metternich à Johann Philipp von Stadion, 27 avril 1808 (cité par James S. Sofka)
+
+En 1813, donc après la défaite de Napoléon en Russie et à la veille de la campagne d'Allemagne, dans laquelle les troupes françaises seront repoussées du pays, Metternich rencontre Napoléon en personne, à Dresde. Il propose sa médiation pour négocier une paix; il renouvellera ces propositions à la fin de la même année (**proposition de Francfort**), qui aurait pour effet de ramener la France à ses frontières de 1799. Napoléon refuse toutes ces propositions, jugeant toute concession territoriale inacceptable. Dans ses mémoires (malheureusement, écrites après coup et souvent jugées peu fiables par les spécialistes), Metternich raconte cette entrevue:
+
+> **Napoléon** : « Vos souverains, nés sur leurs trônes, ne peuvent comprendre les sentiments qui m’animent. Pour eux, ce n’est rien de retourner dans leurs capitales vaincus. Mais moi, je suis un soldat : j’ai besoin d’honneur et de gloire. Je ne puis reparaître devant mon peuple dépourvu de prestige. Il faut que je reste grand, admiré, couvert de gloire.»
+>
+> **Metternich** : «Mais quand cessera donc cet état de choses, dans lequel la défaite et la victoire sont également des raisons de continuer ces guerres désastreuses? Vainqueur, vous réclamez les fruits de votre victoire; vaincu, vous êtes résolu à vous relever encore.»
+>
+> Paroles rapportées dans les *Mémoires* de Metternich
+
+![Entrevue entre Napoléon et Metternich à Dresde en 1813, gravure de 1879](metternich_napoleon_dresde.png){width="12cm"}
+
+Ainsi, pour les monarchies européennes, la France de Napoléon est irrémédiablement révolutionnaire, l'homme qui la dirige est un usurpateur roturier, affairiste et danger pour l'ordre social absolutiste auquel les monarchies les plus conservatrices (les «trois aigles noirs»: Autriche, Prusse, Russie) tiennent -- absolument. Inversement, pour Napoléon, une fois l'esprit révolutionnaire écrasé, au nom de l'ordre public et de la hiérarchie militaire, seule la victoire toujours renouvelée peut faire tenir le régime.
+
+
+### Une Europe française
+L'expansion française bâtit une véritable Europe française; les autorités françaises espèrent, non sans une part de raison, l'**adhésion** des peuples d'Europe à son projet politique.  
+Cette expansion commence bien avant la prise de pouvoir de Bonaparte. La France révolutionnaire et combattante tient un discours universaliste; elle appelle les peuples à secouer le joug des monarchies et affirme son hostilité aux **tyrans**, mais son amitié de tout peuple qui veuille être libre. La Convention naturalise toute un groupe d'étrangers illustres (tels que **Thomas Paine**, Irlandais, présent et actif dans la révolution, mais aussi Benjamin Franklin ou encore Thaddée Kościuszko, héros de la guerre d'indépendance américaine et dirigeant d'un soulèvement en Pologne). Les victoires des armées révolutionnaires permettent donc la formation d'un véritable front républicain, opposé aux monarchies américaines, dans lequel on retrouve l'éphémère **république du Connaught**, en Irlande, la République helvétique, ou encore celle de Naples, en 1799, trop démocratique au goût du Directoire. Durant sa campagne en Italie, en 1796, Napoléon dirige la formation de la République Cispadane, plus tard renommée en **Cisalpine**, martiale et autoritaire à sa façon (P. Serna).  
+Ces **républiques sœurs** correspondant aux aspirations des peuples: les Italiens comptent sur le soutien français et s'inspirent de la Révolution dans leur lutte contre l'Autriche.
+
+> Législateurs et directeurs du peuple français, parlez, et la République italique existera. Une assemblée nationale et un gouvernement provisoire réunis dans Florence ou dans Bologne, au centre de l'Italie, feront un appui à tous les citoyens de ces belles contrées. Une armée auxiliaire sera formée, l'étendard italique flottera dans les airs à côté du drapeau tricolore et les intrigues des étrangers auront été déjouées. Le dix-neuvième siècle verra briller les deux astres vainqueurs et protecteurs qui prédiront à l'Autriche et au cabinet britannique leur prochaine destruction, aux descendants des Germains^[Les États allemands qui aspirent à l'unité] et aux habitants des trois îles^[La Sicile, la Sardaigne et l'île d'Elbe] aujourd'hui enchaînées, leur prochaine libération. Un grand nombre de patriotes des différentes régions de l'Italie, ne craignant pas de se déclarer les organes de la nation italienne toute entière, ont apposé leurs signatures au bas de cette addresse^[Lettre] pour obtenir des législateurs du peuple français que la République Italique indépendante, une et indivisible, amie et alliée de la République française soit promptement et solennellement proclamée.
+>
+> Cesare Paribelli, *Adresse aux législateurs et aux directeurs français*, 1799, Museo del Risorgimento, Milan, Fonds Paribelli
+
+Le modèle français inspire également les patriotes polonais qui forment même une *Société des jacobins polonais*, qui contribuent à l'effort qui aboutit à la proclamation d'une constitution, le 3 mai 1791. 
+
+Cependant, dès la période révolutionnaire, des soulèvements contre l'occupant français éclatent: l'universalisme républicain recouvre déjà un simple expansionnisme.
+
+L'expansion se fait plus large, mais aussi plus brutale sous l'Empire.
+
+![Carte de l'Europe napoléonienne (1804-1815)](carte_empire.png)
+
+Devenu empereur, Napoléon agit au sens plein comme un empereur: au-delà des frontières françaises (qui s'étend aussi, avec des annexions) des États sont crées, découpés, transformés; leurs régimes sont choisis à la convenance de l'empereur. Les «républiques sœurs» s'effacent au profit des monarchies vassales, qui sont confiées à des membres de la famille de l'empereur ou à ses militaires de confiance. Ainsi, les frères de Napoléon sont nommés rois, Jérôme Bonaparte devenant roi de Westphalie (en Allemagne), Joseph Bonaparte est le roi contesté d'Espagne. Cependant, cet arbitraire n'est pas dépourvu de dimension révolutionnaire.
+
+Les princes d'Empire désignés par Napoléon sont toujours imposés au détriment des dynasties et des aristocraties. L'empereur cherche sa légitimation dans une amélioration réelle de la vie des populations:
+
+> Avant le mois de janvier, vous devez avoir divisé votre royaume en départements […]. Ce que désirent avec impatience les peuples d’Allemagne, c’est que les individus qui ne sont point nobles et qui ont des talents aient un droit égal à votre considération et aux emplois, c’est que toute espèce de servage soit entièrement abolie. Les bienfaits du Code Napoléon, l’établissement des jurys, seront autant de caractères distinctifs de votre monarchie […]. Il faut que vos peuples jouissent d’une liberté, d’une égalité, d’un bien-être inconnus aux peuples de la Germanie. Quel peuple voudra retourner sous le gouvernement de l’arbitraire prussien quand il aura goûté les bienfaits d’une administration sage et libérale ? Les peuples de France, d’Italie, d’Espagne désirent l’égalité et veulent les idées libérales. Les privilèges sont contraires à l’opinion générale. Soyez un roi constitutionnel […]. Ce qui m’importe surtout, c’est que vous ne différiez en rien d’établissement du Code Napoléon.
+>
+> Napoléon, Lettre à son frère Jérôme, roi de Westphalie, 15 novembre 1807
+
+Là encore, le Code civil, qui est appliqué, avec des adaptations locales, dans une part significative de l'Europe continentale où il demeure un fondement de l'ordre juridique jusqu'à nor jours, est perçu comme la pièce maîtresse de l'ordre français sur le continent.
+
+![Page de titre du Code civil appliqué dans le Royaume d'Italie](codice_civile.png){width="10cm"}
+
+Mais malgré les bénéfices objectif du Code civil (dont l'autoritarisme n'est pas ressenti de la même façon par qui sort de l'absolutisme!), la domination française, l'occupation militaire et la ponction économique exercée par les troupes empêchent l'adhésion espérée de sa faire là où les intérêts français ne sont pas déjà alignés avec les aspirations des peuples. C'est le cas en Italie, mais aussi en Pologne, où un **Grand Duché de Varsovie** (l'appellation ainsi que l'extension territoriale est une déception pour les patriotes locaux, mais une expansion est espérée) est créé.
+
+![](duche_varsovie.png){width="10cm"}
+
+Pendant sa courte existence, le Grand-Duché agit comme un allié véritable, fournissant des troupes qui sont même capables de mener certaines opérations de manière relativement autonome. Le parcours du prince Joseph Poniatowski, maréchal d'Empire (seul étranger à avoir reçu cette dignité) mort lors de la **bataille de Leipzig** en 1813, est emblématique.
+
+![*La mort du Prince Joseph Poniatowski (1813)*, tableau de January Suchodolski, 1830](poniatowski_1813_suchodolski.png){width="12cm"}
+
+Significativement, cette bataille, affrontement majeur de la campagne d'Allemagne (plus de 500 000 participent à cette bataille, la plus grande de l'histoire avant la Première Guerre mondiale, 92 000 sont morts et blessés en quatre jours) et grande défaite française face à une Sixième coalition aux forces reconstituées, est aussi nommée la **bataille des Nations**: parmi les adversaires de Napoléon, on compte les Russes, les Autrichiens, les Prussiens, mais aussi les Suédois. Les Polonais sont une de rares nations à combattre du côté français. 
+
+### Les nations contre la France
+À l'opposé de l'espoir napoléonien de remporter l'adhésion des peuples grâce aux bienfaits du Code civil, le réveil des nations européennes se tourne presque systématiquement contre la domination française. La comparaison entre le discours de Napoléon dans sa lettre à Jérôme Bonaparte et une expression du sentiment national allemand est éclairante:
+
+> Quelle est la patrie d’un Allemand ?  
+> Est-ce la Prusse ? Est-ce la Souabe ?  
+> Les bords du Rhin où fleurit le pampre ?  
+> Ceux de la Baltique où vole le goéland ?  
+> Non, non, cent fois non !  
+> […]
+>
+> Quelle est la patrie d’un Allemand ?  
+> Dis-moi quel est ce grand pays ?  
+> Aussi loin que la langue allemande résonne,  
+> Et chante la gloire de Dieu dans les cieux,  
+> C’est là qu’est ta patrie,  
+> C’est là, preux Allemand, qu’est ta patrie.  
+>
+> La patrie d’un Allemand, c’est le pays  
+> Capable d’une colère qui anéantisse la futilité gauloise  
+> Où tout Français est l’ennemi  
+> Où tout Allemand est un ami  
+> La voilà, la patrie,  
+> C’est l’Allemagne toute entière !
+>
+> Ernst-Moritz Arndt, *Cinq chants pour les soldats allemands*, Königsberg, 1813 (extrait). Traduction de Maurice Girault
+
+Passons sur la qualité poétique de ce texte. Ce qui est significatif, c'est la différence de l'état d'esprit. Là où la lettre de Napoléon à Jérôme s'attachait à des droits et à l'administration, aux règles juridiques et à des arguments rationnels, le poème de E.-M. Arndt ne s'intéresse à rien de tout cela. Son discours est entièrement identitaire. La division politique de l'Allemagne est rejetée: ce qui unit les Allemands, aux yeux des premiers nationalistes allemands, est à chercher dans la culture: c'est la **langue** et la **culture** qui unit le peuple allemand. Secondairement, cette âme allemande (la germanité?) est opposée à tout ce qui est français: la haine de l'occupant français soude les Allemands dans leur lutte (nous sommes bien dans ce qu'ils appellent *Befreiungskrieg*, la guerre de libération) mais les pousse aussi à se distinguer de l'ennemi: être Allemand, c'est n'être pas du tout comme les Français.
+
+Bien avant la perte de l'Allemagne en 1813, la première fissure dans l'édifice impérial se produit en Espagne. 
+
+![*El tres de mayo 1808 en Madrid*, Francisco de Goya, 1815](tres_de_mayo.png)
+La présence des troupes françaises dans le pays (envoyés pour combattre le Portugal, mais de plus en plus aussi pour contrôler l'Espagne) est rejetée par la population. Lorsque Ferdinand VII prend le pouvoir au détriment de son père Charles IV, Napoléon décide re remplacer la branche espagnole de la dynastie des **Bourbons** par son frère **Joseph Bonaparte**, espérant que son pouvoir serait accepté en Espagne aussi facilement qu'en Pologne ou en Italie. En réalité, les partisans de la France sont minoritaires. Le 2 mai 1808, un soulèvement se déclenche à Madrid. Écrasé le lendemain par les troupes de **Joachim Murat** (le célèbre tableau de Goya représente l'exécution des insurgés), il essaime néanmoins dans d'autres villes de la péninsule. La guerre qui commence, qui donne le terme de **guérilla**, se poursuit jusqu'à la défaite de Napoléon en 1814. La série d'estampes du même Francisco de Goya, *Les Désastres de la guerre*, illustrent amplement les nombreuses atrocités de cette guerre, perçue par les Espagnols comme une véritable guerre d'indépendance. 
+
+La **guerre de Russie en 1812**, dans laquelle des contingents envoyés par des États alliés (ou vassaux) de la France participent, provoque un véritable élan patriotique dans la population russe. Les **partisans**, combattants irréguliers, contribuent réellement à la défaite française en harcelant constamment l'armée de Napoléon. Ainsi, tout particulièrement durant la retraite, les pertes sont augmentées: des soldats isolés ou blessés sont souvent éliminés.
+
+![*En 1812*, tableau d’Illarion Prianichnikov (1874)](en_1812.png)
+
+Cette guerre, connue aussi comme *Guerre patriotique* en Russie, devient un véritable mythe fondateur du côté russe. Significativement, des références à la guerre de 1812 sont très nombreuses durant la Seconde Guerre mondiale, que ce soit dans les images de propagande, dans le choix des noms de code (la grande offensive soviétique d'été 1944 porte le nom de **Bagration**, un des généraux russes de l'époque napoléonienne), sans oublier l'usage du terme *partisan*. La mémoire de la victoire russe de 1812 permet ainsi de souder les Russes et affirmer la possibilité de vaincre un envahisseur puissant, même lorsqu'il s'est enfoncé profondément dans le territoire russe.
+
+![*Attendez ! Laissez-les approcher !*, tableau de Vassili Vassilievitch Verechtchaguine (1842-1904), peint entre 1887 et 1895](laissez-les-approcher.png){width="12cm"}
+
+

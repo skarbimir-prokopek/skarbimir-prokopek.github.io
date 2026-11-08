@@ -141,6 +141,8 @@ Alors que l'ordre du clergé accepte, le 19 juin, de se joindre au Tiers au sein
 >
 > Texte du Serment du Jeu de Paume, le 20 juin 1789, proposé par le député de Paris Bevière
 
+![*Le Serment du Jeu de Paume*, Luc-Olivier Merson d'après Jacques-Louis David, Musée du Château de Versailles](merson_jeu_paume.jpg)
+
 Ce moment est immédiatement reconnu comme fondateur; la décision de le mémorialiser est quasi immédiate. Le tableau monumental, entamé par Jacques-Louis David, déjà célèbre pour ses scènes historiques (la *Serment des Horaces et des Curiaces*, scène tirée de l'histoire romaine de Tite-Live, et dont il reprend la construction pour son tableau du Serment du jeu de paume, est l'un de ses premiers succès), est chargé de l'exécution du tableau. David ne produit que des esquisses préparatoires, qui seront achevées par un autre peintre; mais le moment reste dans les mémoires, éclipsé toutefois par le 14 juillet. La tentative d'annuler toutes ces avancées et de disperser les députés par la force échoue. **Mirabeau** donne la réponse restée célèbre:
 
 > Allez dire à ceux qui vous envoient que nous sommes ici par la volonté du peuple et que nous ne quitterons nos places que par la force des baïonnettes !
@@ -150,6 +152,10 @@ Ce moment est immédiatement reconnu comme fondateur; la décision de le mémori
 Les nobles libéraux (La Fayette, La Rochefoucault, Crillon, d'André) barrent la route aux soldats envoyés sabrer les députés. Le roi finit par accepter l'état de fait: *Eh bien, s'ils ne veulent pas s'en aller, qu'ils restent!* (Louis XVI, le 25 juin 1789)
 
 Le peuple de Paris et de Versailles applaudit les députés du tiers et célèbre le maintien du ministre Necker (c'est bien celui qui a donné son nom à l'hôpital des Enfants-malades), les soldats de la garde suisse, qui servent la personne du roi, sont désarmés. La possibilité d'une répression armée plane toujours, mais le roi n'a pas pleine confiance dans ses troupes. Le 25 juin, 47 membres de la noblesse, dont le duc d'Orléans, rejoignent le Tiers, et le 27, le roi cède complètement et ordonne aux 2 ordres privilégiés de se joindre au Tiers.
+
+:::{.content-visible when-format="html"}
+{{< video https://www.youtube.com/watch?v=jfxkr0XgD5A >}}
+:::
 
 Les avancées sont fêtées, à Paris comme en province. À Lyon, on chante le *Te Deum*, mais peu après des affrontements éclatent entre le petit peuple et les bourgeois.
 
