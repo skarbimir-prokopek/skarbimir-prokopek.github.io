@@ -1,0 +1,396 @@
+---
+title: "L'Empire ottoman, de l'essor au déclin"
+author: "Skarbimir Prokopek"
+lang: fr
+number-sections: true
+toc: true
+sidebar: hggsp
+format: 
+  html: 
+    embed-resources: true
+    reference-location: margin
+    citation-reference: margin
+  pdf:
+    keep-tex: true 
+---
+
+L'Empire ottoman est l'une des plus grandes puissances de la fin du Moyen Âge et de l'Époque moderne. Figure de l'ennemi, notamment pour les Européens de l'Est, l'Empire ottoman est aussi la figure du refuge pour ceux qui ne trouvaient pas (plus) leur place dans l'Europe chrétienne: c'est le jardin de Candide, mais aussi la carrière de nombreux personnages réels. Pour une image littéraire récente, voyez le roman *Q* (en français, *L'Œil de Carafa*), publié sous le nom d'auteur «Luther Blissett» par un collectif littéraire italien désormais nommé Wu Ming, et [accessible légalement en ligne](https://excerpts.numilog.com/books/9782021483253.pdf). Illustration peut-être la plus parfaite (du moins à l'époque moderne) de ce que signifie le mot *empire*, et héritier le plus complet de l'Empire romain dont les Ottomans ont définitivement interrompu l'existence en 1453, l'Empire Ottoman connaît une longue période de déclin qu'il faut interroger plus particulièrement.
+
+Qu'est-ce que l'Empire Ottoman? Son déclin est-il inévitable? 
+
+## Introduction: qu'est-ce qu'un empire?{.unnumbered}
+
+L'Empire ottoman, avant tout autre chose, **est un empire**, au sens plein, entier et ancien. Il a ainsi beaucoup en commun avec ses prédécesseurs et contemporains, l'Empire romain, byzantin, le califat omeyyade et abbasside, ou encore le Saint-Empire romain-germanique, mais peu avec ses adversaires du [xix]{.smallcaps}^e^ siècle, quand bien même certains porteraient le nom d'empire.
+
+Qu'est-ce qu'un empire alors? **C'est un monde**, là où un royaume peut être un pays. C'est la phrase à retenir de ce texte de **Maurice Duverger**, un grand jusriste français au parcours politique très ambigu; mais référénce néanmoins.
+
+> Extrait de **Maurice Duverger**, « Le concept d’Empire. Introduction », dans *Le concept d’Empire*, ouvrage collectif sous la direction de Maurice Duverger, Paris, Presses universitaires de France (PUF), 1980, p. 8-10, 16-17 (c'est moi qui souligne):
+>
+> On peut approcher le concept d’empire en partant de la distinction faite en 1718 par le linguiste français **Gabriel Gérard, qui dénomme ainsi l’«État vaste et composé de plusieurs peuples»**, par opposition au royaume, moins étendu et reposant sur « l’unité de la nation dont il est formé». Cette définition renferme trois éléments. D’abord, l’empire fait partie de la **monarchie**, système politique où le pouvoir suprême est assumé par un seul titulaire, désigné par voie d’hérédité et présentant un caractère sacré. **Dieux incarnés ou simples mandataires et serviteurs de la divinité**, l’empereur et le roi remplissent une certaine fonction **sacerdotale**. Elle ne semble pas différente pour l’un et l’autre, qu’on distingue mal sous cet angle. Les grands empires de l’histoire se sont développés dans cette zone du monde où sont nées les grandes religions universalistes. Entre la Méditerranée et le sud de l’Asie, Bouddha, Zarathoustra, Jésus, Mahomet ont prêché pour tous les hommes et non pour un peuple particulier. L’empire modèle s’est établi dans le polythéisme gréco-romain, dont la souplesse lui a permis d’intégrer les dieux des pays conquis, dans un Panthéon ouvert à tous avant que Constantin n’impose le règne de la croix.
+>
+> Les rapports du monarque et de la divinité ne permettent guère de délimiter l’empire et le royaume. La nature de la religion paraît plus liée au second élément de la définition proposée par Gérard : **l’espace**. Plus que les formes du culte rendu au souverain, **l’œcuménisme** et le **syncrétisme** ont probablement favorisé l’extension territoriale du pouvoir, encore qu’elle puisse prendre d’autres formes, par exemple le respect des coutumes locales et des croyances particulières. Quoi qu’il en soit, l’étendue du territoire constitue un critère fondamental des empires. Il reste vague. Dire qu’un empire est un grand royaume, qu’un royaume est un empire exigu, cela marque bien qu’on ne sait point où passe la limite séparant les deux régimes. À l’usage, on parvient à s’y reconnaître cependant.
+>
+> D’immenses territoires ne se dominent pas sans mal. Pierre Chaunu souligne que Charles  Quint « anéantit presque toutes ses forces dans une entreprise contre l’espace ». En quarante ans de règne, l’empereur passa 3600 jours en chevauchées et 200 en mer, dormant dans 3200 lits différents: soit près d’un tiers du temps à parcourir cet espace où le soleil ne se couchait jamais. La **vastité** des empires domine leur structure. Elle implique d’abord le troisième élément du critère de Gérard: la pluralité des peuples, opposée à l’unité du royaume. La distance physique entraîne la diversité culturelle, tant que les déplacements des hommes et la diffusion des idées se heurtent à des obstacles matériels, surmontés seulement au [xx]{.smallcaps}^e^ siècle. **«Un royaume, c’est un pays; un empire, c’est un monde», souligne Karl Werner**. […] Dans l’ensemble impérial, l’organisation des peuples est aussi variée que l’organisation de l’espace. Elle oscille partout entre deux exigences contraires et complémentaires: celle de la diversité, celle de l’unité. **«Les Perses ont soumis plusieurs peuples, mais ils ont respecté leurs particularités: leur règne peut donc être assimilé à un empire»: cette phrase d’Hegel** éclaire un aspect essentiel du concept qu’on cherche à définir. Par nature, les empires sont plurinationaux. Ils réunissent plusieurs ethnies, plusieurs communautés, plusieurs cultures, autrefois séparées, toujours distinctes. Leur assemblage peut prendre plusieurs formes.
+>
+> La réduction des conflits ne serait-elle qu’un déplacement vers la périphérie? On glisse ici vers un autre aspect des empires, exprimé par le terme d’**impérialisme**. Sont-ils caractérisés par une tendance à l’hégémonie ? Rêvent-ils tous de se dilater sur la terre entière ? […] L’Empire romain se veut unique, c’est-à-dire le seul à être. Sa volonté de conquête est une variété archaïque de l’isolationnisme. **Il considère comme inexistantes ou indignes les nations situées hors de sa mouvance**. Il tend à les absorber ou les réduit à l’état de dépendances. L’empire de Chine n’emploie pas les mêmes moyens, mais repose sur une conception voisine. Il s’est étendu par la conquête mais procède plutôt par assimilation progressive. Il ne nie pas l’existence des autres États: mais il exige qu’ils reconnaissent la souveraineté du Fils du Ciel. Pour celui-ci comme pour l’Imperator, **«l’ordre international n’est que le prolongement de l’ordre intérieur de l’Empire»**, fondé sur l’idée de souveraineté universelle, à la fois rituelle, morale et politique. Cela dit, comme ceux de Rome, les empereurs chinois ont su parfois traiter d’égal à égal avec un peuple ennemi, faute de pouvoir faire autrement.
+
+Maurice Duverger ou les auteurs qu'il cite dans ce passage ne se réfèrent pas particulièrement à l'Empire ottoman, mais il correspond en tout point à la description qu'ils établissent. 
+
+Plus loin d'une analyse historique mais de manière plus suggestive, la meilleure illustration de ce qu'est l'empire (et non «un» empire -- l'empire se veut toujours universel, et ne peut donc y en avoir qu'un seul de véritable!) reste peut-être la tirade de Don Carlos (autrement dit, Charles Quint) qui remplit la **Scène II de l'Acte IV de l'*Hernani* de Victor Hugo**:
+
+> DON CARLOS, seul.
+
+> Charlemagne, pardon ! ces voûtes solitaires\
+> Ne devraient répéter que paroles austères.\
+> Tu t’indignes sans doute à ce bourdonnement\
+> Que nos ambitions font sur ton monument.\
+> — Charlemagne est ici ! Comment, sépulcre sombre,\
+> Peux-tu sans éclater contenir si grande ombre ?\
+> Es-tu bien là, géant d’un monde créateur,\
+> Et t’y peux-tu coucher de toute ta hauteur ?\
+> — Ah ! c’est un beau spectacle à ravir la pensée,\
+> Que l’Europe, ainsi faite, et comme il l’a laissée !\
+> Un édifice, avec deux hommes au sommet,\
+> Deux chefs élus auxquels tout roi né se soumet.\
+> Presque tous les états, duchés, fiefs militaires,\
+> Royaumes, marquisats, tous sont héréditaires,\
+> Mais le peuple a parfois son pape ou son césar,\
+> Tout marche, et le hasard corrige le hasard.\
+> De là vient l’équilibre, et toujours l’ordre éclate.\
+> Électeurs de drap d’or, cardinaux d’écarlate,\
+> Double sénat sacré, dont la terre s’émeut,\
+> Ne sont là qu’en parade, et Dieu veut ce qu’il veut.\
+> Qu’une idée, au besoin des temps, un jour éclose,\
+> Elle grandit, va, court, se mêle à toute chose,\
+> Se fait homme, saisit les cœurs, creuse un sillon ;\
+> Maint roi la foule aux pieds ou lui met un bâillon ;\
+> Mais qu’elle entre un matin à la diète, au conclave,\
+> Et tous les rois soudain verront l’idée esclave,\
+> Sur leurs têtes de rois que ses pieds courberont,\
+> \
+> Surgir, le globe en main, ou la tiare au front.\
+> Le pape et l’empereur sont tout. Rien n’est sur terre\
+> Que pour eux et par eux. Un suprême mystère\
+> Vit en eux, et le ciel, dont ils ont tous les droits,\
+> Leur fait un grand festin des peuples et des rois,\
+> Et les tient sous sa nue, où son tonnerre gronde,\
+> Seuls, assis à la table où Dieu leur sert de monde.\
+> Tête à tête ils sont là, réglant et retranchant,\
+> Arrangeant l’univers comme un faucheur son champ.\
+> Tout se passe entre eux deux. Les rois sont à la porte,\
+> Respirant la vapeur des mets que l’on apporte,\
+> Regardant à la vitre, attentifs, ennuyés,\
+> Et se haussant, pour voir, sur la pointe des pieds.\
+> Le monde au-dessous d’eux s’échelonne et se groupe.\
+> Ils font et défont. L’un délie et l’autre coupe.\
+> L’un est la vérité, l’autre est la force. Ils ont\
+> Leur raison en eux-même, et sont parce qu’ils sont.\
+> Quand ils sortent, tous deux égaux, du sanctuaire,\
+> L’un dans sa pourpre, et l’autre avec son blanc suaire,\
+> L’univers ébloui contemple avec terreur\
+> Ces deux moitiés de Dieu, le pape et l’empereur !\
+> — L’empereur ! l’empereur ! être empereur ! — Ô rage,\
+> Ne pas l’être — et sentir son cœur plein de courage ! —\
+> Qu’il fut heureux celui qui dort dans ce tombeau !\
+> Qu’il fut grand ! De son temps c’était encor plus beau.\
+> Le pape et l’empereur ! ce n’était plus deux hommes.\
+> Pierre et César ! en eux accouplant les deux Romes,\
+> Fécondant l’une et l’autre en un mystique hymen,\
+> Redonnant une forme, une âme au genre humain,\
+> Faisant refondre en bloc peuples et pêle-mêle\
+> Royaumes, pour en faire une Europe nouvelle,\
+> Et tous deux remettant au moule de leur main\
+> Le bronze qui restait au vieux monde romain !\
+> Oh ! quel destin ! — Pourtant cette tombe est la sienne !\
+> Tout est-il donc si peu que ce soit là qu’on vienne ?\
+> Quoi donc, avoir été prince, empereur et roi !\
+\
+> Avoir été l’épée, avoir été la loi !\
+> Géant, pour piédestal avoir eu l’Allemagne !\
+> Quoi ! pour titre césar et pour nom Charlemagne !\
+> Avoir été plus grand qu’Annibal, qu’Attila,\
+> Aussi grand que le monde !… et que tout tienne là !\
+> Ah ! briguez donc l’empire, et voyez la poussière\
+> Que fait un empereur ! Couvrez la terre entière\
+> De bruit et de tumulte ; élevez, bâtissez\
+> Votre empire, et jamais ne dites : C’est assez !\
+> Taillez à larges pans un édifice immense !\
+> Savez-vous ce qu’un jour il en reste ? ô démence !\
+> Cette pierre ! Et du titre et du nom triomphants ?\
+> Quelques lettres à faire épeler des enfants !\
+> Si haut que soit le but où votre orgueil aspire,\
+> Voilà le dernier terme !… — Oh ! l’empire ! l’empire !\
+> Que m’importe ? j’y touche, et le trouve à mon gré.\
+> Quelque chose me dit : Tu l’auras ! — Je l’aurai. —\
+> Si je l’avais !… — Ô ciel ! être ce qui commence !\
+> Seul, debout, au plus haut de la spirale immense !\
+> D’une foule d’états l’un sur l’autre étagés\
+> Être la clef de voûte, et voir sous soi rangés\
+> Les rois, et sur leur tête essuyer ses sandales ;\
+> Voir au-dessous des rois les maisons féodales,\
+> Margraves, cardinaux, doges, ducs à fleurons ;\
+> Puis, évêques, abbés, chefs de clans, hauts barons ;\
+> Puis, clercs et soldats ; puis, loin du faîte où nous sommes,\
+> Dans l’ombre, tout au fond de l’abîme, — les hommes.\
+> — Les hommes ! c’est-à-dire une foule, une mer,\
+> Un grand bruit, pleurs et cris, parfois un rire amer,\
+> Plainte qui, réveillant la terre qui s’effare,\
+> À travers tant d’écho nous arrive fanfare !\
+> Les hommes ! — Des cités, des tours, un vaste essaim,\
+> De hauts clochers d’église à sonner le tocsin ! —\
+\
+> Rêvant.\
+\
+> Base de nations portant sur leurs épaules\
+> \
+> La pyramide énorme appuyée aux deux pôles,\
+> Flots vivants, qui toujours l’étreignant de leurs plis,\
+> La balancent, branlante, à leur vaste roulis,\
+> Font tout changer de place et, sur ses hautes zones,\
+> Comme des escabeaux font chanceler les trônes,\
+> Si bien que tous les rois, cessant leurs vains débats,\
+> Lèvent les yeux au ciel… Rois ! regardez en bas !\
+> — Ah ! le peuple ! — océan ! — onde sans cesse émue,\
+> Où l’on ne jette rien sans que tout ne remue !\
+> Vague qui broie un trône et qui berce un tombeau !\
+> Miroir où rarement un roi se voit en beau !\
+> Ah ! si l’on regardait parfois dans ce flot sombre,\
+> On y verrait au fond des empires sans nombre,\
+> Grands vaisseaux naufragés, que son flux et reflux\
+> Roule, et qui le gênaient, et qu’il ne connaît plus !\
+> [...]
+
+Il ne s'agit pas seulement du pouvoir d'un individu: ce dernier se sent ici écrasé par le poids historique de la dignité impériale. C'est un ordre du monde entier, dont Victor Hugo donne une expression magistrale.  
+Certes, il ne s'agit pas vraiment d'une source historique, mais d'une interprétation par un auteur qui écrit de l'extérieur; plutôt que Charles Quint, il a en tête l'expérience napoléonienne, beaucoup plus proche de lui. Mais il a tout compris.
+
+## La puissance du «Grand Turc»
+
+### Les conquêtes
+L'empire ottoman, comme tous les grands empires prémodernes, se construit à travers des conquêtes successives. Fondé par des descendants des éleveurs nomades issus d'Asie centrale, il s'inscrit dans un schéma qui se répète inlassablement depuis une très haute antiquité.
+
+![Expansion de l'Empire ottoman. Source: [Encyclopedia Britannica](https://www.britannica.com/place/Ottoman-Empire/Restoration-of-the-Ottoman-Empire-1402-81#ref481995)](expansion_ottomane_britannica.png)
+
+L'extension géographique de l'empire au sommet de sa puissance est directement apparente sur la carte. À l'époque moderne, c'est l'empire méditerranéen le plus complet, dont les frontières rappellent puissamment celles de l'empire Byzantin. Cette immensité entraîne bel et bien les difficultés dont parle M. Duverger: certes les sultans quittent peu leur palais, mais le contrôle des parties les plus éloignées de l'empire est toujours difficile. 
+
+
+
+Lorsque l'État ottoman apparaît sur la scène de l'histoire, les Turcs en tant que groupe ethnique et linguistique jouent un rôle important depuis longtemps. Les peuples turciques, parlant des langues étroitement apparentées (encore aujourd'hui, un Ouïghour de la province chinoise du Xinjiang n'aurait aucun mal à se faire comprendre dans une rue d'Istanbul), sont originaires du **Turkestan**, la région comprise entre la Mer Caspienne et le désert de Gobi. Ils sont, traditionnellement, éleveurs nomades. Dès le [ix]{.smallcaps}^e^ siècle, les mercenaires turcs sont nombreux dans l'entourage des **califes abbassides** à Bagdad ou, brièvement, à  Samarra, où un quartier spécifique leur est consacré. Les califes leur font confiance parce qu'ils les voient comme extérieurs aux conflits et jeux de pouvoir locaux; ils sont censés contrebalancer l'influence des Khorassaniens (Persans).   
+La présence turque devient suffisamment importante pour que des dynasties turques s'imposent, d'abord dans le Khorassan même: les Ghaznavides, puis les **Seldjoukides** (nommés ainsi d'après un fondateur éponyme). Ces derniers s'imposent en Anatolie, au dépens de l'empire byzantin, sous la conduite d'**Alp Arslan**; qui inflige aux byzantins la défaite de Manzikert (au Nord du lac de Van), en 1071. Cette bataille permet aux Turcs de s'installer durablement en Anatolie. Le sultanat seldjoukide (dont on ne développe pas ici l'histoire politique très complexe) est une puissance considérable pendant trois siècles; il accueille aussi une activité culturelle intense, majoritairement en langue persane. Son expansion est l'un de principaux déclencheurs des croisades.
+
+Ce sultanat succombe à l'**expansion mongole**. Le sultan seldjoukide de Roum Kay Khusraw II  (notez son nom très persan) est vaincu en 1243 par le commandant mongol Baïdju. Dans le chaos qui suit, les tribus turkmènes qui occupaient la frontière avec l'Empire byzantin forment des **beylicats** (principautés) autonomes. Parmi ces beylicats indépendants se trouve celui fondé par **Osman I^er^** à **Söğüt**, dans l'actuelle préfecture de Bilecik, prise en 1299. Il se lance dans une expansion aux dépens de l'Empire byzantin très affaibli et des autres beylicats turcs. Dès 1354, l'Empire ottoman naissant saisit **Gallipoli**, sur la rive européenne du détroit des **Dardanelles**. Ainsi, l'Empire ottoman est **tout autant, sinon plus, balkanique qu'anatolien**, comme l'Empire byzantin avant lui. Andrinople, nommée **Edirne** en turc, conquise en 1366, devient capitale du sultanat.  
+Une série de victoires marque les jalons de cette expansion. Une coalition de princes serbes, aidés par d'autres chrétiens des Balkans (Hongrois, Valaques...) affronte les Turcs au **Champ des Merles (Kosovo Polje)**, en 1389. Malgré les succès tactiques des Serbes, pour qui cette bataille conserve une valeur identitaire essentielle, leur aristocratie est décapitée (au figuré et, pour certains, au sens propre, comme le prince Lazar Hrebeljanović et ses nobles) et la conquête ottomane, stoppée pour un moment, peut reprendre. Durant la bataille, le sultan Mourad I^er^ est tué, au combat ou, selon certaines sources serbes, assassiné; L'un de ses fils, **Bayezid I^er^, dit *Yıldırım* («la Foudre»)** parvient à redresser la situation, en faisant assassiner son frère au passage. Il achève la conquête du Nord de la Grèce et de la Bulgarie, avant de se porter contre les beylicats turcs restants. Il inflige également une grande défaite à une armée de croisés menée par le roi de Hongrie Sigismond de Luxembourg à **Nicopolis** en 1396.  
+Bayezind est à son tour battu par les Mongols de **Tamerlan** à la bataille d'Ankara en 1402: l'expansion en Anatolie étant temporairement stoppée, l'effort ottoman se porte vers les Balkans. Une dernière tentative de croisade, visant à sauver ce qui restait de l'empire byzantin, est écrasée en **1444 à Varna**.
+Peu après, en **1453**, sous le règne de **Mehmet II** *Fatîh* (le Conquérant), Constantinople est prise. 
+
+La portée symbolique de cette conquête est énorme. Même si l'Empire byzantin n'était plus qu'une ombre de lui-même, réduit à un bout de territoire autour de Constantinople et quelques bribes dans le Péloponnèse (Morée, en vocabulaire médiéval), sa chute est un choc pour le monde chrétien. Les Ottomans s'imposent comme une grande puissance et **assument l'héritage romain**, avec la prétention à l'universalité que cela suppose. Plusieurs grandes familles de l'aristocratie grecque s'intègrent dans les élites de l'empire, acceptant ce fait.
+
+L'expansion continue: en 1475, les Ottomans prennent contrôle des possessions génoises dans la Mer Noire et imposent un protectorat sur le **khanat de Crimée**. Au début du [xvi]{.smallcaps}^e^ siècle, **Selim I^er^ *Yavuz* étend massivement les frontières de l'empire: la Syrie, le Levant (Palestine et Liban), l'Égypte, ainsi que les lieux saints (La Mecque de Médine) sont conquis. Le dernier calife abbasside, Mohammed Al-Mutawakkil III, qui n'a alors plus aucun pouvoir politique, est emmené à Constantinople (Istanbul), permettant ainsi aux sultans ottomans de prendre le titre califal et revendiquer l'autorité sur l'entièreté de l'Oumma. 
+
+![Süleyman le Magnifique et François I^er^, peints par Titien](Francois_I_Suleiman.jpg)
+
+Le sultan suivant, Süleyman I^er^ *Kanuni*, connu en Occident sous le nom de **Soliman le Magnifique** est le souverain emblématique de la période de la grandeur ottomane. Il poursuit l'expansion en Méditerranée, avec la conquête de Chypre, le siège de Malte (ou les Hospitaliers résistent avec succès), ainsi que l'établissement de la régence d'Alger. La conquête des Balkans est achevée avec la victoire de **Mohàcs en 1526** sur les Hongrois, puis l'annexion de la Bosnie, Croatie et Dalmatie. Vienne soutient un premier siège ottoman en 1529. À l'Est, Bagdad, puis le reste de l'Irak est prise sur les Perses Safavides. 
+
+Des expéditions plus lointaines visent le Yémen, Bahreïn, et même le sultanat d'Aceh, sur l'île de Sumatra, qui reste un protectorat ottoman jusqu'en 1904.
+
+![Allégorie de la Bataille de Lépante, par Véronèse](Allegoria_della_battaglia_di_Lepanto.jpg)
+
+Durant son apogée, l'Empire ottoman conserve une supériorité confortable sur ses adversaires. Ainsi, en **1571**, la flotte de Selim II est défaite à **Lépante** par les forces de la Sainte-Ligue, alliance formée par Venise, l'Espagne, les États Pontificaux et l'Ordre de Malte, rejointe par des navires génois et savoyards. **Miguel de Cervantes** participe à ce combat et y perd une main. Cette victoire a un grand retentissement en Europe chrétienne, où elle est largement célébrée comme un coup d'arrêt infligé à l'expansion ottomane. À Istanbul, on s'inquiète peu: le grand vizir **Sokollu Mehmet Pacha** (issu d'une influente famille chrétienne de Bosnie et excellent exemple de la pratique de *devşirme*) dit à l'ambassadeur vénitien Marcantonio Barbaro:
+
+> Vous venez pour voir comment nous supportons notre malchance. Mais vous devriez connaître la différence entre notre perte et la vôtre. En nous emparant de Chypre, nous vous avons coupé un bras ; en détruisant notre flotte à Lépante, vous nous avez rasé la barbe. Un bras coupé ne peut pas repousser une nouvelle fois, mais une barbe rasée repousse avec plus de force à nouveau.
+
+1683, l'année du **second siège de Vienne** par les Ottomans, commandés par le grand vizir **Kara Mustafa** («Mustafa le Noir», apparemment en raison de son tempérament taciturne plutôt que de son teint), est considérée comme l'apogée de la puissance ottomane. Peu après, les revers militaires commencent à s'accumuler, en annonçant une longue phase de reflux.
+
+
+### Les peuples de l'empire
+En grandissant par conquêtes successives, l'empire ottoman rassemble inévitablement sous son pouvoir des peuples différents. En cela, il ressemble à beaucoup d'empires du passé, une partie des stratégies par lesquelles il intègre ces peuples et maintient leur fidélité reprennent des modèles bien éprouvés.  
+La diversité, comme le montre le texte de Maurice Duverger cité en début de ce chapitre, fait partie de la définition d'un véritable empire. Il s'agit d'une diversité **ethnique, linguistique, mais aussi religieuse**. Dès les premiers temps de son expansion, l'empire Ottoman intègre des populations chrétiennes, les Grecs, les Slaves des différentes nations balkaniques, les Arméniens, les Kurdes, plus tard les Albanais ou encore les Hongrois, sans oublier, évidemment, les différents peuples turciques, les Arabes, les Persans, les peuples du Caucase comme les Tchérkesses (Circassiens)... L'adhésion de ces populations est absolument essentielle pour le fonctionnement de l'empire. 
+
+Le premier mécanisme qu'il faut mentionner est le statut de **zimmi** (dans la forme turque du mot, la translittération de l'arabe est **dhimmi**) dont bénéficient les populations non-musulmanes de l'empire. Ce n'est pas une invention ottomane, mais une tradition qui remonte aux premiers temps de l'Islam, que les Ottomans perpétuent jusqu'à la réforme de 1855. Les **gens du Livre** (*Ahl al-Kitab*), c'est-à-dire juifs, chrétiens et zoroastriens sont considérés comme des protégés des musulmans. Ils conservent le droit de pratiquer leur religion, ainsi que leurs propriétés. Ils sont astreints à payer unb impôt personnel (*djizya*) ainsi qu'un impôt foncier (*kharaj*, mot qui dans certaines langues de l'Europe de l'Est actuelle a pris le sens de «racket»), là où les musulmans payent le *zakat*, c'est-à-dire l'aumône exigée par le Coran, mais transformée en impôt depuis les temps du calife 'Abd al-Malik au [viii]{.smallcaps}^e^ siècle. Quelques limitations leur sont imposées, comme l'interdiction aux chrétiens de faire sonner les cloches des églises, parfois l'interdiction de monter à cheval, mais en général, ce statut reste très vivable voire confortable, et particulièrement protecteur pour toutes les communautés dissidentes. C'est particulièrement le cas des Juifs, pour qui le statut de dhimmi est de largement préférable à un pouvoir chrétien souvent imprévisible et parfois violent. 
+
+L'Empire ottoman s'assure la fidélité de ses diverses populations en **cooptant les élites**. Plutôt que de les détruire ou les remplacer, (et cela en dépit des violences et atrocités qui ont lieu pendant les phases de conquête, voire lorsqu'il s'agit d'écraser des soulèvements), le pouvoir ottoman s'associe les élites établies des peuples conquis qui deviennent ses meilleurs agents. La communauté **phanariote** et la famille **Cantacuzène** peuvent en être un exemple.   
+Le **Phanar** est à l'origine le nom d'un quartier de Constantinople où se regroupent les familles aristocratiques chrétiennes, souvent d'origine grecque (il s'agit donc des survivants de l'aristocratie byzantine; les Cantacuzène ont donné plusieurs grands nobles et même empereurs byzantins, mais il n'est pas certain que les Cantacuzène phanariotes soient la même famille que les Cantacuzène byzantins). Cette aristocratie grecque est très liée à l'aristocratie roumaine (valaque). Le parcours type des ses membres commence par la fonction de **drogman**, qui signifie au départ interprète, mais ne se limite pas à l'exercice de traduction: les *drogmans* sont aussi négociateurs et plus généralement intermédiaires. Les carrières phanariotes continuent souvent dans les principautés tributaires (donc subordonnées, mais non annexées) de la Valachie et Moldavie. 
+
+Enfin, il faut souligner l'institution du **devşirme**. Nommé «ramassage» en turc, ce système est désigné comme «enlèvement des enfants» en grec et «impôt de sang» dans les langues slaves est à la fois très violent et bénéfique pour les communautés visées. Il s'agit d'un enlèvement par les autorités de garçons âgés de huit à dix-huit ans, prélevés particulièrement dans les communautés chrétiennes des Balkans. Ils sont ensuite convertis de force à l'Islam et élevés dans les familles turques, puis enrôlés dans l'un des quatre corps: le Palais, les Scribes (c'est-à-dire l'administration), le Clergé, et l'Armée. Les plus brillants peuvent être envoyés à l'École du Palais (*Enderûn Mektebi*) qui mène vers les positions les plus élevées dans l'État, comparable à la haute fonction publique. Dans le domaine militaire, la formation la plus emblématique que ces jeunes rejoignent sont les **janissaires** (*Yeni Çeri*, la «jeune troupe»), corps d'infanterie d'élite qui ont un poids politique non négligeable. Cette pratique est certes redoutée, mais elle offre aussi une **possibilité d'ascension sociale** parfois fulgurante, à tel point que des familles turques et musulmanes pauvres proposent parfois leurs enfants pour le *devchirmé* (on pourrait comparer cela à la pratique médiévale occidentale de l'**oblation** qui ouvre des possibilités de carrière ecclésiastique brillante à des enfants d'origine modeste). Le paradoxe propre à l'Empire ottoman est cependant que les jeunes issus de devchirmé deviennent des *Kapıkulu Ocağı*, autrement dit des *esclaves de la Porte*. L'objectif de la création de ce système, dès le [xiv]{.smallcaps}^e^ siècle, était de limiter l'importance de l'aristocratie turque et l'empêcher de menacer le pouvoir du sultan. Cela signifie cependant que la **classe dirigeante de l'Empire ottoman est servile**: les fonctions clés de l'État sont occupées part des esclaves directs du sultan.  
+
+![Sokollu Mehmet Pacha, grand-vizir ottoman, 1505-1579](Mehmed_Sokolović_(ca_1505-1579).png){width="10cm"}
+
+Personnage déjà cité, **Sokollu Mehmet Pacha**, grand-vizir de Süleyman le Magnifique, Selim II et Mourad III est une parfaite illustration de ce système et ses avantages. Né dans une famille chrétienne orthodoxe de Serbie (Sokolović, nom dérivé de *Sokol*, »faucon»), il est élevé dans un monastère où son oncle est moine. Il est enrôlé dans le devchirmé à l'âge de dix-huit ans, c'est-à-dire très tard. Il enchaîne alors des succès militaires et s'élève dans la hiérarchie, jusqu'à prendre en charge la politique de l'empire entier, que Selim II lui laisse mener à sa guise. L'arrachement à la famille que représente le devchirmé ne signifie cependant pas une rupture complète. Sokollu Mehmet Pacha se souvient parfaitement de sa famille: il fait construire une mosquée dans son village natal, ainsi que plusieurs ponts dans sa Bosnie natale, dont certains survivent encore. À la mort de sa mère, il édifie une église orthodoxe où il la fait enterrer. Enfin, en 1557, il soutient la restauration du patriarcat serbe de Peć, qui est confié à son cousin. 
+
+Ainsi, l'acceptation du pouvoir ottoman est dans l'intérêt de nombreuses communautés de l'empire, en tout cas de leurs élites qui s'appuient sur le pouvoir du Sultan qui en retour garantit leur position. Plus près du terrain, le pouvoir ottoman constitue une garantie de l'ordre public et d'une forme de sécurité dans des territoires par ailleurs très conflictuels. Un voyageur français écrit ainsi au [xvii]{.smallcaps}^e^ siècle:
+
+> Les nations du pays n'ont pas cette liberté de se faire insulte les unes aux autres. Elles ont à rendre compte aux Turcs de toutes leurs actions, et comme elles savent la rigueur de leurs lois, elles vivent avec beaucoup de réserve et dans une grande paix les unes avec les autres, quoique dans le fond elles se haïssent mortellement, comme il est véritable de le dire des Grecs et des Arméniens.
+>
+> *Le Voyage à Smyrne. Un manuscrit d'Antoine Galland (1678)*, Paris, Chandeigne, 2000
+
+Sans reprendre dans le détail l'affirmation de ce voyageur, notons que, d'une part, la paix imposée par les Turcs l'est au prix d'une réelle violence que les autorités ottomanes sont prêtes à exercer. 
+Le contrôle exercé par les Turcs n'est pas direct: l'Empire s'accommode d'une large autonomie de ses composantes pourvu que tous se soumettent au sultan.  
+D'autre part, le **cosmopolitisme** typique des empires prémodernes ne signifie pas un *vivre-ensemble* tel qu'on le rêverait aujourd'hui: les populations différentes se côtoient au quotidien, se spécialisent dans certains métiers et se regroupent dans certains quartiers des villes, mais ne se mélangent que rarement.
+
+### Les Ottomans dans la politique européenne
+L'Empire ottoman est donc vaste, il abrite une population nombreuse et diverse. De sa puissance **démographique**, il tire une armée nombreuse, condition nécessaire (même si non suffisante) de la puissance. Les critères traditionnels de la puissance sont réunis. 
+Envisageons les Ottomans comme acteurs de la politique européenne plus large. 
+
+La question de leur rapport avec d'autres puissances environnantes se pose d'autant plus que l'Empire ottoman déclinant montre une tendance à l'isolationnisme. De nombreuses représentations produites en Occident voient l'empire ottoman comme **un extérieur**: un ennemi contre lequel on se bat -- c'est la perception autrichienne, hongroise ou encore polonaise -- éventuellement un extérieur exotique qui associe le danger et la possibilité de trouver refuge. C'est, plus ou moins, l'image que donne encore le *Candide* de Voltaire, dont le personnage trouve son «jardin» à cultiver chez les Turcs.
+
+La réponse à la question économique est directement liée à la géographie. Dans une économie prémoderne (et donc préindustrielle), le potentiel économique est **déterminé par la population** et le **territoire**: pas de production sans producteurs, pas de croissance économique sans croissance démographique. Or, nous avons vu que l'Empire ottoman est vaste, très peuplé et comprend des régions riches et productives, comme l'Égypte, la Syrie ou la Crimée. 
+
+![](ottoman_imperial_system.jpg)
+
+Cet empire contrôle des **routes commerciales** essentielles qui connectent le bassin méditerranéen à l'Est: les routes terrestres vers l'Inde et la Chine (la Route de la soie qu'avait parcourue Marco Polo), mais aussi la route de la Mer Rouge. Ce n'est pas seulement un avantage supplémentaire de l'extension des terres ottomanes: la prise de contrôle de ces routes commerciales anciennes et actives est la motivation principale de la conquête de la Syrie. En retour, l'expansion ottomane et le contrôle que les Turcs exercent désormais sur les routes terrestres vers l'Orient contribue à pousser les marchands chrétiens à chercher des voies alternatives, ce qui aboutit aux «grandes découvertes» et l'expansion occidentale de l'Époque moderne.
+
+Sur le plan diplomatique, les Ottomans affectent l'**isolationnisme**. Là aussi, la définition de l'empire, par laquelle nous avons commencé, s'applique ici parfaitement: ce qui est en dehors de l'empire est en principe indigne ou inférieur. Les traités que les ottomans nouent avec les autres puissances sont formulés comme s'ils étaient **octroyés** par les Ottomans, et non bilatéraux. Le cérémonial de cour est fait pour rappeler cette infériorité: le rituel de *bagalgîr* impose une prosternation forcée par deux gardes aux envoyés qui sont donc presque assimilés à des captifs. Les Ottomans ont donc renforcé la *proskynèse* héritée des Byzantins (qui à son tour était un héritage remontant à la Perse Achéménide). Néanmoins, les contacts diplomatiques sont non seulement réels, mais intenses. **François I^er^** noue ainsi une durable alliance franco-ottomane contre son grand adversaire, **Charles Quint**. 
+
+> Allah le Très-Haut, Celui qui donne, Celui qui enrichit, Celui qui aide  
+> Avec la diligence d’Allah gloire à Son Pouvoir, que Sa parole soit la plus haute,
+>
+>Et avec les miracles du maître des Prophètes, le modèle du groupe des purs, Mohamed l’élu, celui qui est doté d’une *barakah* immense, avec le soutien des quatre âmes saintes, Abî Bakr, Umar, Uthmân et Alî, qu’Allah soit satisfait d’eux tous et de tous les proches d’Allah.
+>
+> [*toghta*, monogramme du sultan : Soliman, le fils de Selim, toujours victorieux]
+>
+> Moi, qui suis le sultan des sultans, le souverain des souverains, le distributeur des couronnes aux monarques de la surface du globe, l’ombre de Dieu sur la terre, le sultan et le *padichah* de la mer Blanche [c'est-à-dire la Méditerranée], de la mer Noire, de la Roumélie, de l’Anatolie, de la province de Karaman, de la province de Sivas, de la province de Zülkadriye, de la province de Diyarbakir, du Kurdistan, de l’Azerbaïdjan, de la Perse, de Damas, d’Alep, de l’Égypte, de La Mecque, de Médine, de Jérusalem, de l’Arabie, du Yémen et de plusieurs autres contrées que mes nobles aïeux et mes illustres ancêtres conquirent par la force de leurs armes, et que mon auguste majesté a également conquises avec mon glaive flamboyant et mon sabre victorieux, sultan Suleiman-Khan. Toi qui es François, le roi du pays de France.
+>
+> Vous avez envoyé une lettre à ma Porte, asile des souverains, par laquelle vous avez fait savoir que l’ennemi s’est emparé de votre pays, et que vous êtes actuellement en prison, et vous avez demandé ici aide et secours pour votre délivrance. Prenez donc courage, et ne vous laissez pas abattre. Il n’est pas étonnant que des empereurs soient défaits et deviennent prisonniers. Sachez que comme l’ont fait nos glorieux ancêtres et nos illustres aïeux; moi aussi, ceint de mon sabre, je ne m’abstiens pas de faire des expéditions et des conquêtes. Nuit et jour notre cheval est sellé et notre sabre est ceint.
+>
+> Que Dieu très-haut facilite le bien ! À quelque objet que s’attache sa volonté, qu’elle soit exécutée ! Du reste, en interrogeant votre susdit agent sur les affaires et les nouvelles, vous en serez informé. Sachez-le ainsi.
+>
+> Écrit au commencement de la lune de *rebiul-akhir* 932 [en année de la Hégire], à la résidence de la capitale de l’empire, Constantinople la bien gardée.
+>
+>Lettre de Soliman I^er^ en réponse à François I^er^, février 1526, 167,5 × 35 cm, conservée à la [BNF, département des manuscrits, supplément turc n° 1638 (fond de Bétune 8507)8](https://gallica.bnf.fr/ark:/12148/btv1b52508208f)
+
+Les premiers échanges ont lieu durant la captivité de François I^er^ après sa défaite à Pavie. 
+
+Les deux puissances se coordonnent, voire combattent ensemble, notamment sur mer, où les Ottomans commandés par l'amiral **Khayr ad-Din Barberousse**, qui sera aussi **beylerbey d'Alger** et **sultan de Tunis**, affronte les Espagnols et leurs alliés génois (menés par un autre grand personnage, Andrea Doria, artisan de la longue alliance entre Gênes et l'Espagne). Ainsi, en 1543, les forces jointes franco-ottomanes assiègent Nice, puis la flotte ottomane hiverne à Toulon, transformée pour l'occasion en ville musulmane - on convertit même temporairement la cathédrale en mosquée où est chanté cinq fois par jour l'appel à la prière. La même année, des troupes françaises, notamment l'artillerie, assistent la campagne ottomane en Hongrie.  
+Mons intenses après la fin des guerres d'Italie de François I^er^, les contacts franco-ottomans durent jusqu'à la fin de l'Ancien régime.   
+Sur le plan économique, les accords avec les Ottomans, qui aboutissent aux **Capitulations de l'Empire ottoman** de 1569 (conclues entre Selim II et Charles IX) donnent une position privilégiée dans le commerce avec l'Empire ottoman, ce qui compense en partie l'avantege que les Habsbourgs tirent du commerce avec l'Amérique. De son côté, la France se pose comme protectrice des chrétiens de l'Empire ottoman, officialisée par les Capitulations de 1604 (entre Henri IV et Ahmet I^er^).  
+
+Dans l'Europe chrétienne, l'alliance franco-turque est amplement critiquée comme impie. Cela oblige des auteurs français à construire une défense de cette alliance, ce qui passe par la mise en avant d'une image positive de l'Empire ottoman, très éloignée des clichés négatifs des époques plus récentes. 
+
+Dès le premiers contacts, on trouve ainsi une image favorable de l'ordre et de la paix intérieure qui règne dans l'empire ottoman: 
+
+> Un ordre étonnant, pas de violence. Des marchands, et même des femmes, vont et viennent en toute sécurité, comme dans une ville européenne. La vie est aussi sûre, aussi agréable et facile qu'à Venise. La justice est dite avec tant de justesse qu'on est tenté de croire que les Turcs sont désormais devenus chrétiens, et que les chrétiens sont désormais devenus Turcs.
+>
+> Antonio Rincon, 1532, ambassageur de François I^er^ décrivant le camp militaire de Soliman le Magnifique.
+
+Ces contacts se traduisent aussi par un certain intérêt artistique pour les productions turques, aussi bien en arts plastiques qu'en littérature et en musique. La *Marche pour la cérémonie des Turcs* de Jean-Baptiste Lully, le morceau le plus emblématique composé pour le  *Bourgeois gentilhomme* de Molière, en est un exemple. Non seulement la cérémonie est représentée dans la pièce, et qu'une inspiration réelle (bien qu'on puisse la trouver lointaine de nos jours) de la musique turque est présente dans cette pièce; Louis XIV a commandé cette comédie pour glorifier son image de Roi-soleil, mais aussi pour en imposer à l’ambassadeur ottoman, Müteferrika Süleyman Ağa qui avait refusé de s'incliner devant le roi, considérant qu'il représentait une puissance supérieure. Banni de Versailles, l'ambassadeur s'impose tout de même dans la société française qui se précipite aux cérémonies de café qu'il organise, et conserve l'habitude de boire du café après le départ de Soliman Agha. 
+
+:::{.content-visible unless-format="pdf"}
+{{< video https://www.youtube.com/watch?v=GaKPo_Ngv2s >}}
+:::
+
+L'Empire ottoman à son apogée est non seulement une puissance militaire, mais encore un acteur important de la politique plus large, en position de pivot entre l'Europe chrétienne, l'Asie du Sud et l'espace russe.
+
+## Le long déclin de l'«homme malade»
+Le siège de Vienne en 1683 marque l'apogée de l'expansion ottomane, mais aussi le début d'une longue phase reflux. L'échec devant Vienne (qui coûte la vie au vizir Kara Mustafa) aurait pu apparaître comme un revers ponctuel, le traité de **Karlowitz** en 1699 confirme la nouvelle tendance. L'empire ottoman entre dans une phase de déclin relatif par rapport aux puissances occidentales, mais c'est le [xix]{.cmallcaps}^e^ siècle qui apparait comme la période de long déclin.
+
+
+### La pression adverse 
+
+#### La puissance déclinante
+La défaite devant Vienne ou encore le traité de Karlowitz qui, à la toute fin du [xvii]{.smallcaps}^e^ siècle, marque un premier recul territorial significatif de l'Empire ottoman, marquent un changement de tendance. Dans un premier temps, il s'agit donc d'un recul devant **les adversaires traditionnels**: l'Autriche passe à l'offensive et progresse en Hongrie et dans la péninsule balkanique. Peu après, l'Empire ottoman doit reculer face à la Russie qui s'affirme comme une nouvelle puissance. Une étape essentielle est franchie lors de la guerre russo-turque de 1768-1774 qui aboutit au **traité de Küçük Kaynarca** (orthographié aussi «Koutchouk-Kaïnardji») en **1774**. L'Empire ottoman perd la Crimée et des territoires sur la rive nord de la Mer Noire; la Moldavie et la Valachie, traditionnellement vassales des Ottomans, passent sous une sorte de condominium dans lequel la Russie s'affirme comme protectrice des chrétiens orientaux. Le khanat de Crimée retrouve formellement son indépendance mais devient bientôt un protectorat russe.
+
+À la fin du [xviii]{.smallcaps}^e^ siècle, la puissance l'Empire Ottoman recule nettement par rapport aux puissances voisines et concurrentes; cependant, l'entrée dans le siècle suivant marque une **accélération** de ce recul ainsi qu'un **changement de nature**. 
+
+En **1798**, le général Napoléon Bonaparte lance l'expédition d'Égypte. Certes, l'entreprise finit en échec retentissant, après avoir permis à Bonaparte de se propulser au pouvoir et déclenché la fascination culturelle pour l'Égypte ancienne. Mais l'Empire Ottoman perd définitivement le contrôle de l'Égypte, qui se gouvernait déjà largement elle-même. Plus grave, les Ottomans sont incapables d'agir contre l'expédition française, le corps ottoman envoyé contre Napoléon est défait en Syrie. Ce sont les Britanniques qui viennent à bout des français et gardent une influence décisive sur l'Égypte dont ils comprennent parfaitement la position stratégique.  
+
+En 1812, un nouveau traité défavorable faut passer de nouvelles terres de l'Empire Ottoman vers la Russie, en Bessarabie et Azerbaïdjan. Mais si les deux empires restent des adversaires traditionnelles, aux yeux des puissances européennes, l'Empire Ottoman est de moins en moins un égal. En 1814-1815, les Ottomans ne sont pas invités à Vienne, alors que les Russes et les Autrichiens y jouent un rôle central. Plutôt qu'un acteur de l'ordre européen, l'empire Ottoman est de plus en plus une réserve de territoires ouverts à l'expansion coloniale des puissances coloniales. Les interventions se multiplient:
+
+#### Un terrain d'expansion: vers la «Question d'Orient»
+La France et la Grande Bretagne soutiennent le combat des Grecs pour l'indépendance (1821-1829) et infligent aux Turcs la **défaite navale de Navarin, en 1827**, la dernière bataille navale de l'histoire à opposer des flottes entièrement composées de voiliers, mais où les Turcs sont à l'ancre et ne manœuvrent qu'au bout de leurs chaînes de mouillage (!); le traité d'Andrinopole qui conclut la guerre indépendance grecque consacre aussi la conquête russe de la Géorgie et le protectorat sur la Valachie, Moldavie et Serbie. L'année d'après, la France, poussée par l'Angleterre, se lance dans la conquête de l'**Algérie**, complète après la **défaite en 1847 de l'émir 'Abd el-Kader**.
+
+L'Égypte, dirigée depuis 1805 par **Mehmed Ali** (orthographié aussi **Muhammad Ali**, voire **Méhémet Ali**), officier ottoman d'origine albanaise qui s'impose face aux **mamelouks** avec l'aval du sultan Selim III, prend de fait son indépendance et se lance dans une politique de modernisation qui en fait la première puissance du monde musulman. En 1832-1833, la brouille entre Mehmed Ali et le sultan Mahmoud II se solde par une défaite humiliante de l'armée ottomane face aux Égyptiens moins nombreux mais mieux équipés, qui conquièrent la Syrie et la Palestine, battent les ottomans à **Konya**, en pleine Anatolie, puis vont jusqu'à menacer Constantinople. 
+
+Lorsque la guerre reprend en 1839, la Grande-Bretagne intervient pour écraser la puissance égyptienne naissante: Mehmed Pacha est forcé de restituer la Syrie et la Palestine à l'empire ottoman, il perd sa flotte et son armée, et un **traité de libre-échange** lui est imposé, ce qui donne au Royaume-Uni le contrôle sur l'économie égyptienne. Ainsi, le territoire de l'ancien Empire ottoman dont les différentes partie cherchaient à s'autonomiser devient terrain dde l'expansion coloniale des puissances européennes. **Lord Palmerston** admet ouvertement: 
+
+> La soumission de Mohammed Ali à l'Angleterre [...] pourrait paraître injuste et partiale, mais nous sommes partiaux; et les intérêts supérieurs de l'Europe requièrent que nous le soyons.
+
+La France est exclue de ce partage pour avoir soutenu Mehmed Pacha en espérant pousser ses pions en Syrie. 
+
+Dès le début de la confrontation avec l'Égypte, l'Empire ottoman se tourne vers son adversaire récurrente, la Russie. Cette dernière, tout en grignotant régulièrement les terres ottomanes, ne souhaite pas l'effondrement complet des Ottomans. Le ministre des affaires étrangères du tsar résume cela ainsi:  **«La Russie verrait succéder un voisin fort et victorieux à un voisin faible et vaincu»**.
+
+> [...] Que faites-vous en soutenant le pacha d'Égypte, en l'adoptant contre son souverain, en le fortifiant, en le légitimant en Égypte, en Syrie? Évidfemment, vous faites trois choses également funestes à l'intérêt de conservation de la France. Premièrement, vous affaiblissez, vous exténuez, vous démembrez l'empire turc, à qui ovous enlevez ses plus beaux territoires, et vous placez ce fantôme d'empire sous la tutelle forcée et nécessairement litigieuse des puissances occidentales, intéressées à son héritage et veillant son dernier soupir. Il n'y a certes là conditon de sécurité pour personne; c'est la rivalité diplomatique organisée à tout jamais entre les puissances [...]. Mais si aujourd'hui à l'égard de l'Orient [...][la France] inquiète, elle complique, elle menace tantôt la Russie sur ses intérêts vitaux de la mer Noire, tantôt l'Autriche sur ses intérêts commerciaux de l'Adriatique, tantôt l'Angleterre sur son immense intérêt de communication avec ses 60 millions de sujets dans les Indes; si ces puissances vous voient tour à tour dsemander avec elles l'intégrité de l'empire et le *statu quo* et le pousser au démembrement, menacée chacune dans ses intérêts spéciaux et toutes dans leur orgueil, ne finiront-elles par concevoir contre la France des défiances qu'elles ne doivent qu'aux tergiversations de son cabinet? Est-ce là de la conservation? N'est-ce pas plutôt établir à Constantinople un foyer d'animosités et de suspicions, où le feu des collisions en Euroipe sera conservé en Orient dans une question qu'il fallait allumer ou éteindre?
+>
+>Alphonse de Lamartine, discours à la Chambre des députés, séance du 11 janvier 1840 (cf manuel Hacheztte, p. 123)
+
+Au même moment, **Alphonse de Lamartine** définit la **question d'Orient** devant le parlement français. L'affaiblissement de l'Empire ottoman (qualifié de «fantôme d'Empire») crée un vide que les puissances (Russie, Grande-Bretagne, France) ne peuvent que chercher à remplir, mais elles ont aussi intérêt à éviter un effondrement trop brutal qui risquerait d'entraîner des conséquences imprévisibles. Une dizaine d'années plus tard, dans une conversation avec l'ambassadeur britannique George Hamilton Seymour le 9 janvier 1853, le tsar Nicolas I^er^ forge une expression qui collera à l'Empire Ottoman jusqu'à la fin de son existence: 
+
+> – Nous avons entre nos mains un homme malade – un homme très malade: ce sera, je vous le dis franchement, un grand malheur si, un de ces jours, on devait le perdre, surtout avant que toutes les dispositions nécessaires soient faites.  
+– Votre Majesté est si gracieuse que vous me permettrez de faire une autre observation. Votre Majesté dit que l’homme est malade; c’est très vrai; mais que Votre Majesté daigne m’excuser si je remarque qu’il appartient à un
+généreux et puissant homme de traiter avec douceur l’homme malade et faible.
+
+Le «généreux et puissant homme» de Seymour est plutôt la Grande-Bretagne, qui ne tarde pas à s'allier avec les Ottomans contre les Russes pour limiter les ambitions de ces derniers, que l'empire des Tsars qui souffre d'une maladie assez similaire à celle des Ottomans. L'expression elle-même est appelée à faire carrière, en 1860 elle est reprise par le *New York Times* pour qualifier l'Autriche. 
+
+Malgré la **guerre de Crimée** où l'alliance anglo-française inflige une défaite aux Russes, le grignotage de l'Empire ottoman continue. En 1860-1861 la France intervient au Liban et en Syrie dans le but affiché de protéger les chrétiens d'Orient. Au début de la décennie 1880, les Britanniques occupent définitivement l'Égypte tandis que la France occupe la Tunisie où elle s'oppose aux intérêts italiens. 
+
+Le dépeçage final de l'Empire intervient à la suite de la Première guerre mondiale. L’Empire ottoman souhaite d'abord rester neutre, mais entretient déjà des relations étroites avec l'Allemagne qui fournit des officiers et des instructeurs pour ses armées. Les Allemands réussissent à attirer les Ottomans dans la guerre: deux de leurs navires modernes, les croiseurs SMS *Goeben* et *Breslau* étaient présents en Méditerranée pour soutenir les opérations allemandes dans les guerres balkaniques. Les navires bombardent des positions françaises et anglaises dans les premiers jours de la guerre mais il n'est plus question de quitter la Méditerranée. Une course-poursuite maritime s'engage alors. Les navires allemands réussissent à éviter les forces britanniques lancées derrière eux et se réfugient à Constantinople. Les Allemands saisissent alors l'occasion de transformer une situation militaire insoluble en un succès diplomatique et offrent les deux navires aux Ottomans, qui les renomment *Yavuz Sultan Selim* et *Midilli*.i
+
+Les Ottomans tiennent face aux Russes et infligent même une défaite aux forces du *Commonwealth* britannique qui tentent de débarquer à **Gallipoli** pour prendre le contrôle des Dardanelles (1915-1916). Mais en 1916, au **Hedjaz** éclate la **insurrection arabe** (à laquelle participe **T. E. Lawrence**, connu comme *Lawrence d'Arabie*, militaire et théoricien de la guérilla, écrivain, et inspirateur du personnage de Paul Atréides de *Dune*) et gagne du terrain pour arriver à prendre Damas en 1918. La même année, les Britanniques écrasent les troupes ottomanes à Megiddo.  
+Avant même la fin de la guerre, la défaite prévisible des Ottomans permet aux puissances de l'Entente de prévoir un partage de l'empire mourant, consigné dans un accord secret de 1916, connu comme les **accords Sykes-Picot** (du nom des deux principaux négociateurs, le Britannique sir Mark Sykes, et François Georges-Picot pour la France, même si les accords sont signés par l'ambassadeur français à Londres Paul Cambon et Edward Grey du *Foreign Office*).
+Ces accords, repris après la guerre, sont encore considérés, particulièrement dans le monde arabe, comme une des principales causes de l'instabilité de la région et comme le symbole de l'arbitraire colonial qui prétend prendre en compte les volontés des populations concernées mais sert en réalité les intérêts des puissances. 
+
+![Le partage de l'Empire ottoman prévu par les accords Sykes-Picot, complétés par les accords de Saint-Jean-de-Maurienne](Peace-conference-memoranda-respecting-syria-arabia-palestine5.jpg)
+Battu dans la Guerre, l'Empire ottoman est contraint d'accepter le très défavorable **Traité de Sèvres** de 1920. Mais à ce moment, une guerre civile turque entre ce qui reste du pouvoir ottoman et les nationalistes de **Mustafa Kemal Atatürk** est déjà en cours. Les nationalistes, qui s'imposent, sont en mesure de résister aux troupes grecques, françaises et arméniennes lors de la guerre gréco-turque de 1919-1922. Dans un premier temps, les Grecs voient à portée de main la réalisation de la *Magali Idea*, le rêve de recréer une Grèce proche de l'Empire byzantin du passé, incluant Constantinople, la Ionie (côte Ouest de l'Asie mineure, avec la ville de Smyrne/Izmir) et les communautés grecques d'Anatolie. Mais l'offensive grecque s'effondre et les Turcs kémalistes reprennent le terrain perdu, en commettant au passage de nombreux massacres (dont celui des Grecs pontiques, reconnu par la Grèce comme un génocide).
+
+Un traité différent est alors signé à **Lausanne (1923)**. Il reconnaît la légitimité de la République de Turquie kémaliste qui se stabilise dans ses frontières actuelles (à l'exception du **sandjak d'Alexandrette**, ou Iskenderun, qui est cédé à la Turquie en 1939).
+
+
+### L'éveil des nations
+Si les puissances extérieures voient l'Empire ottoman comme un terrain d'expansion tout en prolongeant son existence, l'aspiration des nations jusque-là intégrées dans l'empire à l'indépendance est une menace nouvelle et croissante au [xix]{.smallcaps}^e^ siècle.
+
+Il faut cependant distinguer **les tendances centrifuges** des provinces (beylicats, etc) de l'Empire, tendance bien connue et typique des Empires anciens, et l'affirmation des nations propre à l'époque contemporaine.
+
+L'Égypte nous fournit un excellent indicateur. Lorsque les troupes françaises de Napoléon débarquent en Égypte en 1798, un communiqué est diffusé à la population. Ce communiqué (cf la «républicanisation de l'Europe» évoquée dans le chapitre sur la Révolution) propose aux habitants de l'Égypte la rhétorique universaliste typique de la Révolution française: les troupes napoléoniennes se présentent en libératrices des «Arabes» égyptiens opprimés par les «Turcs». Or, cette communication tombe à plat. Outre les défauts de la traduction en arabe (peu de spécialistes maîtrisent cette langue dans la France du [xviii]{.smallcaps}^e^ siècle), ces catégories **ne font aucun sens pour les concernés**. Le mot «Arabe» n'a pas pour eux de sens national contemporain, que les Français supposent alors, mais désigne les Bédouins, donc des pillards pour qui les Égyptiens sédentaires n'ont aucune sympathie et avec qui ils ne s'identifient absolument pas. Ils ne se sentent pas non plus opprimés par des «Turcs» puisque ce mot, pour eux, désigne des paysans anatoliens; un passant à Constantinople se sentirait offensé à cette époque d'être désigné comme un «Turc», ce qui équivaudrait pour lui à être traité de rustre. Les Ottomans sont en fait désignés comme des *Rumi*, «Romains», en véritables héritiers de l'universalité impériale de Byzance. À la même époque, la chancellerie ottomane est perplexe devant les événements en France, si bien que, ne sachant pas quelles expressions employer envers les dirigeants républicains, invente le terme de la **«Grande Nation»**, qui sera repris par les Français eux-mêmes. 
+
+Deux décennies plus tard, des soulèvements nationaux éclatent en Grèce et dans les provinces danubuiennes, Moldavie et Valachie.  
+L'éveil national grec précède celui des autres nationalités de l'Empire Ottoman, aidé par les contacts culturels et commerciaux avec l'Europe occidentale, et par la différence religieuse: le christianisme orthodoxe et l'Église sont une composante essentielle de l'identité grecque.  
+Le soulèvement est préparé par le travail des écrivains tels que **Rigas** ou **Adamantios Karaïs**, admirateurs des révolutions américaine et grecque, qui s'adressent aux Grecs de l'Empire ottoman, mais aussi à la diaspora grecque, et aux autres nations (notamment slaves) de l'empire. Ces lettrés préparent aussi le terrain à l'étranger, puisqu'ils placent dans les puissances occidentales l'espoir d'une aide décisive face aux Ottomans. Dès **1814** est fondée à Odessa la **Filiki Eteria** ou «société des amis», société sécrète patriotique organisée sur le modèle de la Franc-Maçonnerie. La direction de cette organisation est proposée à **Ioannis Kapodistrias**, originaire de l'île de Corfou, alors vénitienne et membre du patriciat vénitien, puis diplomate au service du tsar. Ce dernier refuse (alors que ses deux frères sont membres de l'Eteria), les conspirateurs s'adressent alors à un autre révolutionnaire grec au service russe, **Alexandre Ypsilantis**. 
+
+La révolte commence en 1821, à la fois dans les provinces danubiennes, dirigée par Ypsilantis, et en Grèce continentale. En Moldavie, la révolte finit par la défaite de la bataille de Dragatsani; entre les nations impliquées, des conflits apparaissent, si bien que la mémoire roumaine y voit une révolution nationale roumaine trahie par les Grecs, tandis que pour les Grecs, c'est un mouvement révolutionnaire des Grecs danubiens, trahi par les Valaques. Mais en Grèce propre, les insurgés remportent des victoires initiales et reçoivent une aide étrangère, surtout en mer. Le **1^er^ janvier 1822, l'indépendance de la Grèce est proclamée à Épidaure**, avec **Aléxandros Mavrokordàtos** à la tête du Conseil exécutif. La riposte ottomane a été brutale: les Grecs de Constantinople sont massacrés en 1821, le patriarche Grégoire V est pendu publiquement. La reconquête des territoires insurgés est l'occasion de massacres, dont le plus célèbre est celui de l'île de **Chios**, en avril 1822, où le nombre de victimes est estimé à 24 000 tués et 40 000 réduits en esclavage; 10 à 20 000 réussissent à s'enfuir. Cet événement connaît un grand retentissement en Europe, comme en témoigne le tableau d'E. Delacroix, acheté immédiatement par Charles X, ainsi que le poème *L'enfant grec* de Victor Hugo.
+
+![*Scènes des massacres de Scio*, Eugène Delacroix, 1824](Scene_des_massacres_de_Scio.jpg)
+
+**Mehmed Pacha** intervient aux côtés de l'Empire Ottoman et envoie son fils Ibrahim Pacha, qui reprend Crète et mène une reconquête du Péloponnèse (**Morée**; sa politique de déportation des Grecs vers l'Égypte contribue à lui aliéner le soutien occidental. Les Grecs sont affaiblis par une guerre civile qui éclate entre les tendances politiques (les *politiques* contre les *militaires*, mais aussi les *Rouméliotes* de la Grèce continentale contre les *Moréotes* du Péloponnèse). En 1827, la situation militaire des Grecs est désespérée mais face au mouvement *philhéllène** en Europe et les pressions russes et françaises, l'opposition autrichienne à l'intervention cède. La flotte ottomane est détruite par les Britanniques à **Navarin**, alors qu'un corps expéditionnaire français chasse Ibrahim Pacha du Péloponnèse. Le conflit est réglé par une paix turco-russe à Andrinople (Edirne) en 1829, la Conférence de Londres 1830 proclame et garantit l'indépendance de la Grèce, ce qui est ratifié par les Ottomans par le **traité de Constantinople** en 1832. 
+
+Cependant, la question grecque n'est pas close: le territoire de l'État grec est relativement réduit par rapport à la Grèce historique et à l'aire de peuplement grec, il reste donc un puissant **irrédentisme** grec que nous verrons à l'œuvre dans la guerre gréco-turque de 1919 et encore dans le conflit larvé entre les deux pays qui continue de nos jours.
+
+Le sentiment national et l'effort de libération roumain se poursuit durant le Printemps des peuples en 1848. Les «provinces danubiennes» passent de plus en plus de la dépendance ottomane à l'orbite russe. En Transylvanie, les aspirations nationales des Roumains se heurtent à celles des Hongrois dès cette époque.
+
+De leur côté, les Serbes se soulèvent tôt. Dès 1804, **Karađorđe Petrović** (c'est-à-dire «Georges le Noir»), un notable d'extraction paysanne qui avait dû par le passé s'exiler en Autriche après avoir tué un Turc, est élu à la tête d'un soulèvement serbe. Après des succès militaires remportés en 1805 et 1806, les insurgés prennent Belgrade et forcent la Sublime Porte à reconnaître une principauté de Serbie, dont Karađorđe devient **gospodar** héréditaire.   
+En 1813, la Russie étant occupée par sa lutte contre Napoléon, les Ottomans entament une reconquête de la Serbie. Karageorges est forcé à l'exil, où il entame des contacts avec la Filiki Eteria; mais une seconde révolte éclate en 1815, sous la conduite de **Miloš Obrenović**. Le sultan Mahmoud II doit à nouveau reconnaître l'existence de la Serbie, avec Obrenović pour prince. Ce dernier finit, deux ans plus tard, par assassiner Karađorđe; déclenchant ainsi une rivalité acharnée entre les dynasties Obrenović et Karađorđević.  
+Comme pour les Grecs, la question n'est pas pour autant résolue. Il reste de nombreuses populations Serbes qui vivent soit en territoire ottoman, soit autrichien; l'Autriche vise à s'emparer des territoires slaves des Balkans et réunir sous la dynastie des Habsbourg les populations concernées. Cette doctrine de l'**austroslavisme** apparaît insuffisante pour les nationalistes serbes. En 1844, **Ilija Garašanin** présente au prince **Alexandre Karađorđević** un document confidentiel titré «Esquisse», **Načertanije**, qui propose de réunir tous les Slaves du sud hormis les Bulgares dans une «Grande Serbie», conception qui aboutira en 1919 à la création du «Royaume des Serbes, Croates et Slovènes», gouverné par Pierre I^er^ Karađorđević -- ce royaume prend par la suite le nom de la **Yougoslavie**.
+
+Les revendications d'indépendance s'éveillent aussi chez les Albanais, même si elles n'aboutissent qu'au début du [xx]{.smallcaps}^e^ siècle
+
+Le **nationalisme arabe** se forme un peu plus tardivement. La confrontation avec les puissances coloniales occidentales est centrale dans son développement, plus encore que l'opposition à l'Empire ottoman. Son berceau est l'Égypte de Mehmed Ali et Ibrahim Pacha. Leur volonté d'indépendance envers l'Empire ottoman (qui n'exclut pas de combattre pour le compte du sultan, contre les Grecs ou contre l'alliance du chef bédouin Mohammed ibn Saoud et du prédicateur rigoriste Abd al-Wahhab, qui est chassé de La Mecque par les troupes égyptiennes en 1818) et de modernisation. Cette volonté s'appuie sur un mouvement de renaissance culturelle (**Nahda**), porté par des **oulémas** réformistes comme **Rifa'a al-Tahtawi**, réformateur de l'**Université al-Azhar** du Caire. Un courant nationaliste-islamiste émerge autour d'**Abd al-Rahman al-Kawakibi** et de **Mohammed Rachid Rida**, fondateur de la très influente revue *Al-Manâr* («Le Phare»). En **Syrie**, où la domination ottomane se maintient, le militantisme arabe est davantage focalisé sur la langue arabe comme élément principal d'une identité appelée à dépasser les clivages religieux: ainsi, **Boutros al-Busatni**, issu d'une famille chrétienne maronite et converti plus tard au protestantisme, lance dans les années 1860-80 une série de grands projets :une première encyclopédie arabe (*Da'irat al-Ma'arif*, «Le dictionnaire du savoir»), un dictionnaire (*Muhit al-Muhit*, «L'Océan des océans»), une revue (*Al-Jinan*, «Les Jardins») ainsi qu'une série de pamphlets politiques *Nafir Suriya*, «Le Clairon de la Syrie».  
+Ce travail de construction d'un nationalisme arabe moderne, partiellement soutenu par la France et les États-Unis, aboutit à la **Révolte arabe** de 1916-1918.
+ 
+
+### La réforme impossible
+Si les premières défaites ottomanes ont pu être prises pour des revers passagers, le début du [xix]{.smallcaps}^e^ siècle est catastrophique de manière flagrante: la faiblesse de l'Empire désormais incapable de répondre aux menaces saute aux yeux. Sans surprise, les efforts de modernisation concernent d'abord le domaine militaire.
+Conscient de la faiblesse de l'armée ottomane désormais dépassée, le sultan **Sélim III** tente des réformes modernisatrices et centralisatrices. Il s'agit surtout de former une armée moderne, fondée sur la conscription, et d'assurer son financement par un système d'impôt moderne. Ce «nouvel ordre», *Nizâm-ı Cedîd* provoque l'inquiétude des **janissaires** et des conservateurs, qui renversent le sultan en 1807 et dissolvent la nouvelle armée. 
+
+![Le sultan Mahmoud II, portant une tunique inspirée des uniformes occidentaux et le fez](Mahmud_II.jpg)
+
+Le sultan Mahmoud II revient à cette idée. Il forme une nouvelle **armée ottomane**, organisée sur le modèle occidental, habillée d'uniformes à la française (tunique bleue et **fez**, qui remplace le turban) et entraînée par des instructeurs britanniques et prussiens. Les janissaires protestent à nouveau, mais le sultan y est préparé: le corps des janissaires est dissous et les mutins traqués et exécutés. La suppression des janissaires, qualifiée par le sultan lui-même d'«heureux événement» (**Vaka-i Hayriye**) lui vaut l'hostilité des conservateurs, mais l'un de principaux verrous à la réforme a sauté.
+
+Mahmoud II et ses collaborateurs préparent le rescrit **Hatt-i Sharif** de **Gülhane**, proclamé par le jeune sultan **Abdülmecid I^er^** le 3 novembre 1839, le premier décret de la série des réformes connue sous le nom des **Tanzimat**. Ce premier édit tend à égaliser les sujets ottomans de toutes les religions et à garantir la propriété de leurs biens. L'idée qui anime le Hatt-i Chérif et les Tanzimat en général est l'**ottomanisme**: la volonté de construire une unité ottomane, fondée sur l'adhésion au pouvoir central de l'Empire, qui pourrait dépasser les différences ethniques comme religieuses. 
+
+Un deuxième texte emblématique est proclamé en 1856, soit immédiatement après la défaite dans la guerre de Crimée. Le rescrit (**firman**) connu sous le titre de **Hatt-i Humayoun** institutionnalise le système des communautés religieuses (**Millet**) qui reçoivent une «constitution», un chef élu et un conseil communautaire. Les communautés gèrent leurs affaires internes, mais toute discrimination religieuse est interdite; le **kharâj**, c'est-à-dire l'impôt foncier pesant sur les *zimmi*, est aboli. Les réformes se poursuivent. En 1868, le lycée de Galatasaray, qui existe encore, est créé. L'année suivante, un Code civil est proclamé.
+
+Ces réformes, rapides, ne permettent toutefois pas d'enrayer de manière visible le déclin de l'empire, ni d'éviter des difficultés économiques: en 1875, l'Empire déclare la banqueroute. Le sultan Abdülaziz doit abdiquer, remplacé brièvement par un éphémère Mourad V, puis par **Abdülhamid II**. Ce dernier est au tout début de son règne forcé par les modernisateurs et libéraux à proclamer la **constitution de 1876**, qui conserve le pouvoir exécutif au sultan mais confie le législatif à un parlement **bicaméral**. Mais deux ans plus tard, après une défaite face à la Russie, le sultan suspend le parlement et la constitution, et restaure un pouvoir absolu qu'il exerce avec brutalité.
+
+![Carticature française d'Abdülhamid II, publiée en 1904 après des massacres des Arméniens commis par les troupes *hamidiyeh* entre 1894et 1896. Ces «massacres hamidiens» ont fait 200 000 morts, 100 000 femmes sont enlevées](Sultan_Hamid.jpg)
+
+Cette réaction monarchique est un coup d'arrêt des Tanzimat au sens politique. Une modernisation technique continue: des chemins de fer sont construits, comme l'Orient-Express (1889), la ligne Damas-Amman-Médine (1900-1908) ou encore la ligne vers Bagdad, construite avec l'aide des capitaux allemands (*Bagdadbahn*).
+
+La **marine** est un excellent exemple des difficultés de cette modernisation. Tous les efforts de construction de navires modernes n'empêchent pas des défaites humiliantes tout au long du siècle. Avec les développements techniques (machine à vapeur, blindage métallique puis construction métallique des coques, développement de l'artillerie...), l'arsenal ottoman se révèle incapable de construire des navires modernes de manière autonome: les machines et les canons doivent être achetés à l'étranger. Même cela s'avère insuffisant, puisque entre les projets de construction ou des acquisitions, les navires ne sont pas entretenus, et les équipages sont mal entraînés.
+
+La révolution des **Jeunes-Turcs** en 1908 impose le rétablissement de la constitution et un début de la sécularisation de l'État. Après une tentative de contre-coup d'État conservateur en 1909, le sultan est définitivement déposé et remplacé par Mehmed V, qui n'exercera pas de véritable pouvoir. 
+
+La révolution jeune-turque n'est complète qu'après la défaite de la Première Guerre mondiale et la guerre civile de 1919. Une série fulgurante de réformes est alors lancée.
+
+En 1922, le **sultanat est aboli** en 1922, en 1923 la République est proclamée, l'année suivante le **califat** est à son tour aboli. La loi religieuse est abolie, remplacée par des codes d'inspiration occidentale (Code civil suisse, code criminel français, code pénal italien, code commercial allemand), la lacité est introduite (1928) puis constitutionnalisée (1937). L'enseignement est unifié et laïcisé dès 1924, l'alphabet arabe est remplacé par l'alphabet latin (1928) et une série d'institutions culturelles est créée pour réformer la culture dans l'esprit du nationalisme turc. Entre 1926 et 1934 l'**égalité juridique entre les hommes et les femmes** est imposée, les premières députées femmes étant élues dès 1935. La tenue occidentale est imposée (avec l'interdiction du fez, désormais perçu comme symbole de l'archaïsme plutôt que de réforme), l'état civil est introduit, les poids et mesures standardisées; l'économie est développée avec l'aide soviétique à coups de plans.
+
+## Conclusion{.unnumbered}
+Au début du [xx]{.smallcaps}^e^ siècle, l'«homme malade de l'Europe» a fini par rendre l'âme. La Turquie, qui lui succède, est **autre chose**: l'État-nation turc, puissamment et violemment nationaliste, recentré sur sa base anatolienne (c'est aussi ce que signifie le déplacement de la capitale d'Istanbul, trop cosmopolite et maritime, vers Ankara, anatolienne et terrienne), victorieux dans sa guerre de libération, rêvant d'autarcie économique. On pourrait lorgner sur la Turquie contemporaine, qui exige désormais d'être appelée *Türkiye*. Le premier ministre R. T. Erdoğan se réclame d'un néo-ottomanisme. La Turquie conserve le nationalisme **panturquiste** de Mustafa Kemal (**Atatürk**, ou «Père des Turcs», à partir de 1934) comme fondement idéologique, mais renoue avec une ambition de *leadership** dans le monde musulman. Cette synthèse des héritages ne peut toutefois pas changer le fait fondamental que la Turquie actuelle et l'Empire ottoman étaient des entités politiques complètement différentes.   
+Ce dernier, parfait exemple d'une puissance traditionnelle, prémoderne, n'a jamais pu se réinventer en puissance du monde moderne, pas plus que ses homologues. Le saut dans la modernité a nécessité une changement de nature. Autrement dit, pour construire la puissance (moderne) de la Turquie, il a fallu achever le vieil empire qui, pour avoir été pendant presqu'un siècle qualifié de moribond, n'est pas mort de lui-même, mais bien de mort violente. 
+
